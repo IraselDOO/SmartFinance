@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://smartfinance.me"),
+  metadataBase: new URL("https://s-fin.me"),
   title: "Smart Finance Doo | Računovodstvene usluge u Ulcinju - Бухгалтерия в Черногории",
   description:
     "Профессиональные бухгалтерские услуги, налоговый консалтинг и регистрация бизнеса в Ульцине и по всей Черногории. Računovodstvo, porezi i osnivanje firmi u Ulcinju. Smart Finance Doo.",

@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # ====================================================================
-# Deployment script for Smart Finance (smartfinance.montewebs.com)
+# Deployment script for Smart Finance (s-fin.me)
 # Target: spaceship-vps (Spaceship USA)
 # ====================================================================
 
