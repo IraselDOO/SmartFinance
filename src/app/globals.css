@@ -73,19 +73,35 @@
 .office-nav {
   display: flex;
   align-items: center;
-  gap: clamp(16px, 2vw, 36px);
+  gap: clamp(12px, 1.35vw, 28px);
   color: var(--office-ink);
-  font-size: clamp(14px, 0.98vw, 16px);
+  font-size: clamp(13px, 0.9vw, 15.5px);
   font-weight: 450;
   white-space: nowrap;
 }
 
 .office-nav a {
+  position: relative;
   transition: color 160ms ease;
 }
 
 .office-nav a:hover {
   color: #525d64;
+}
+
+.office-nav a.office-nav__link--active {
+  font-weight: 650;
+  color: var(--office-ink);
+}
+
+.office-nav a.office-nav__link--active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: var(--office-gold);
 }
 
 .office-header__right {
@@ -164,7 +180,7 @@
   align-items: center;
   justify-content: flex-end;
   flex-shrink: 0;
-  min-width: clamp(155px, 12vw, 210px);
+  min-width: auto;
 }
 
 .office-header__phone {
@@ -176,6 +192,7 @@
   font-weight: 600;
   letter-spacing: -0.02em;
   text-decoration: none;
+  white-space: nowrap;
   transition: color 160ms ease;
 }
 
@@ -228,6 +245,88 @@
   padding-inline: clamp(18px, 1.5vw, 24px);
   padding-block: 10px;
   font-size: clamp(13px, 0.95vw, 15px);
+  white-space: nowrap;
+}
+
+@media (max-width: 1560px) {
+  .office-header .office-shell {
+    width: calc(100% - clamp(24px, 2.5vw, 48px) * 2);
+  }
+
+  .office-header__inner {
+    gap: clamp(12px, 1.1vw, 20px);
+  }
+
+  .office-brand__symbol {
+    width: clamp(40px, 3vw, 52px);
+  }
+
+  .office-brand__wordmark {
+    width: clamp(128px, 9.6vw, 170px);
+  }
+
+  .office-nav {
+    gap: clamp(10px, 1vw, 18px);
+    font-size: clamp(12.5px, 0.85vw, 14px);
+  }
+
+  .office-header__right {
+    gap: clamp(10px, 0.9vw, 16px);
+  }
+
+  .office-lang-switcher__btn {
+    min-width: 44px;
+    padding: 0 7px;
+    gap: 5px;
+    font-size: 11px;
+  }
+
+  .office-header__phone {
+    font-size: clamp(13px, 0.92vw, 15px);
+    gap: 6px;
+  }
+
+  .office-header__action {
+    padding-inline: 14px;
+    gap: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1320px) {
+  .office-brand__symbol {
+    width: 38px;
+  }
+
+  .office-brand__wordmark {
+    width: 120px;
+  }
+
+  .office-nav {
+    gap: 10px;
+    font-size: 12.5px;
+  }
+
+  .office-lang-switcher__btn {
+    min-width: 40px;
+    padding: 0 6px;
+    gap: 4px;
+  }
+
+  .office-lang-switcher__flag {
+    width: 13px;
+    height: 9px;
+  }
+
+  .office-header__phone {
+    font-size: 12.5px;
+  }
+
+  .office-header__action {
+    padding-inline: 12px;
+    gap: 8px;
+    font-size: 12.5px;
+  }
 }
 
 .office-menu-toggle {

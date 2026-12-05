@@ -1,0 +1,215 @@
+{
+  "slug": "hotel-vat-7-9-percent-initiatives",
+  "briefSlug": "2026-12-04",
+  "publishedAt": "2026-12-04",
+  "checkedAt": "2026-12-04",
+  "status": "draft_bill",
+  "category": "taxes",
+  "relatedServiceId": "consulting",
+  "locales": {
+    "ru": {
+      "seoTitle": "НДС для гостиниц Черногории: инициативы 7% и 9% (EPA)",
+      "seoDescription": "Обзор парламентских инициатив EPA 1242, 1248, 1251: снижение ставки PDV для гостиниц с 15% до 7% или 9%, предлагаемые сроки и действия для отелей и апартаментов.",
+      "dateLabel": "Обзор 3 декабря 2026 (инициативы окт.–нояб.)",
+      "statusLabel": "Депутатские инициативы",
+      "categoryLabel": "Налоги и PDV",
+      "audienceTags": ["Гостиницы и отели", "Апартаменты", "Туризм и HoReCa"],
+      "title": "НДС для гостиниц: варианты снижения ставки до 7% и 9%",
+      "lead": "3 декабря портал ePorezi опубликовал обзор трёх депутатских законопроектов (внесённых депутатами, а не Правительством), два из которых предлагают снизить ставку НДС (PDV) на услуги размещения с действующих 15% до 7% или 9%.",
+      "sections": [
+        {
+          "heading": "Суть парламентских инициатив",
+          "paragraphs": [
+            "В обзоре отмечены три предложения, находящиеся в процедуре Скупщины: EPA 1242 (30.10.2026), EPA 1248 (10.11.2026) и EPA 1251 (14.11.2026).",
+            "Два из них касаются гостиничных и иных услуг размещения (снижение ставки с 15% до 7% или 9%), причём для варианта 9% предложено применение с 1 января 2027 года."
+          ],
+          "bullets": [
+            "EPA 1242 (30.10.2026): перевод услуг размещения с 15% на 7%.",
+            "EPA 1251 (14.11.2026): сниженная ставка 9% на услуги размещения с 1 января 2027 года.",
+            "EPA 1248 (10.11.2026): ставка 7% на моторное топливо и 0% на лекарства, медизделия и базовые продукты."
+          ]
+        },
+        {
+          "heading": "Важная оговорка по статусу",
+          "paragraphs": [
+            "Это инициативы групп депутатов, а не правительственные законопроекты; голосование по ним не проводилось. Ставки PDV в кассовом и бухгалтерском ПО (eFiskalizacija) до официального принятия и публикации в Službeni list CG не меняются."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "Что делать отелям и апартаментам (особенно в Ульцине)",
+        "items": [
+          "Смоделировать прайс-лист и маржинальность на 2027 год в двух вариантах — при сохранении ставки 15% и при снижении до 7% / 9%.",
+          "Действующие ставки PDV в учётной программе и на фискальных кассах пока не изменять.",
+          "Отслеживать прохождение инициатив через парламентские комитеты и итоговый текст закона."
+        ]
+      },
+      "ctaHeading": "Нужно просчитать налоговую модель для отеля или апартаментов?",
+      "ctaText": "Бухгалтеры Smart Finance в Ульцине помогут оценить маржу, настроить учёт PDV и подготовиться к туристическому сезону 2027.",
+      "ctaButton": "Обсудить с консультантом",
+      "ctaPrefillMessage": "Интересует модель расчёта PDV и тарифов на 2027 год для объекта размещения.",
+      "editorialSignature": "Подготовлено отделом учёта Smart Finance Doo, Ульцинь",
+      "disclaimer": "Обзор подготовлен по данным вторичного профильного источника ePorezi и не является индивидуальной налоговой консультацией.",
+      "sources": [
+        {
+          "label": "Обзор проектов EPA 1242, 1248, 1251 (ePorezi)",
+          "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+          "secondary": true
+        }
+      ]
+    },
+    "me": {
+      "seoTitle": "PDV za hotele u Crnoj Gori: inicijative 7% i 9% (EPA)",
+      "seoDescription": "Pregled poslaničkih inicijativa EPA 1242, 1248, 1251: smanjenje PDV-a za smještaj sa 15% na 7% ili 9%, predloženi rokovi i preporuke za hotele.",
+      "dateLabel": "Pregled 3. decembra 2026 (predlozi okt–nov)",
+      "statusLabel": "Poslaničke inicijative",
+      "categoryLabel": "Porezi i PDV",
+      "audienceTags": ["Hoteli", "Apartmani", "Turizam i HoReCa"],
+      "title": "PDV za hotele: predlozi smanjenja stope na 7% i 9%",
+      "lead": "Dana 3. decembra portal ePorezi objavio je pregled tri poslanička predloga zakona (koje su podnijeli poslanici, a ne Vlada), od kojih dva predlažu smanjenje PDV-a na usluge smještaja sa važećih 15% na 7% ili 9%.",
+      "sections": [
+        {
+          "heading": "Suština poslaničkih predloga",
+          "paragraphs": [
+            "U pregledu su obuhvaćena tri predloga u skupštinskoj proceduri: EPA 1242 (30.10.2026), EPA 1248 (10.11.2026) i EPA 1251 (14.11.2026).",
+            "Dva predloga se odnose na usluge smještaja (smanjenje sa 15% na 7% ili 9%), pri čemu je za opciju od 9% predložena primjena od 1. januara 2027. godine."
+          ],
+          "bullets": [
+            "EPA 1242 (30.10.2026): prelazak usluga smještaja sa stope 15% na 7%.",
+            "EPA 1251 (14.11.2026): snižena stopa 9% za usluge smještaja od 1. januara 2027.",
+            "EPA 1248 (10.11.2026): stopa 7% na motorno gorivo i 0% na ljekove, medicinska sredstva i osnovne namirnice."
+          ]
+        },
+        {
+          "heading": "Napomena o statusu predloga",
+          "paragraphs": [
+            "Radi se o inicijativama grupa poslanika, a ne o predlozima Vlade, i Skupština o njima još nije glasala. Stope PDV-a u računovodstvenom softveru i eFiskalizaciji ne mijenjaju se do zvaničnog usvajanja i objave u Službenom listu CG."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "Šta hoteli i apartmani treba da urade (posebno u Ulcinju)",
+        "items": [
+          "Pripremiti modele cijena i marže za 2027. godinu za oba scenarija — uz stopu 15% i uz sniženu stopu 7% / 9%.",
+          "Važeće PDV stope u programu i fiskalnim kasama za sada ne mijenjati.",
+          "Pratiti raspravu u odborima Skupštine i konačni tekst zakona."
+        ]
+      },
+      "ctaHeading": "Potreban vam je poreski model za hotel ili apartmane?",
+      "ctaText": "Računovođe Smart Finance u Ulcinju pomoći će vam oko kalkulacije marže, podešavanja PDV evidencije i pripreme za sezonu 2027.",
+      "ctaButton": "Zakažite konsultaciju",
+      "ctaPrefillMessage": "Zanima me model obračuna PDV-a i cijena za 2027. za turistički smještaj.",
+      "editorialSignature": "Pripremio sektor računovodstva Smart Finance Doo, Ulcinj",
+      "disclaimer": "Pregled je zasnovan na sekundarnom stručnom izvoru (ePorezi) i ne predstavlja pojedinačni poreski savjet.",
+      "sources": [
+        {
+          "label": "Pregled predloga EPA 1242, 1248, 1251 (ePorezi)",
+          "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+          "secondary": true
+        }
+      ]
+    },
+    "sq": {
+      "seoTitle": "TVSH për hotelet në Mal të Zi: nismat 7% dhe 9% (EPA)",
+      "seoDescription": "Pasqyra e nismave parlamentare EPA 1242, 1248, 1251: ulja e TVSH-së (PDV) për akomodimin nga 15% në 7% ose 9% dhe hapat praktikë për hotelet.",
+      "dateLabel": "Pasqyra 3 dhjetor 2026 (nismat tet–nën)",
+      "statusLabel": "Nisma të deputetëve",
+      "categoryLabel": "Tatimet dhe TVSH",
+      "audienceTags": ["Hotele", "Apartamente", "Turizëm & HoReCa"],
+      "title": "TVSH-ja për hotelet: opcionet për uljen e normës në 7% dhe 9%",
+      "lead": "Më 3 dhjetor portali ePorezi publikoi pasqyrën e tre projektligjeve të dorëzuara nga deputetët (jo nga Qeveria), dy prej të cilave propozojnë uljen e TVSH-së (PDV) për akomodimin nga 15% në 7% ose 9%.",
+      "sections": [
+        {
+          "heading": "Thelbi i nismave parlamentare",
+          "paragraphs": [
+            "Pasqyra mbulon tre propozime në procedurë parlamentare: EPA 1242 (30.10.2026), EPA 1248 (10.11.2026) dhe EPA 1251 (14.11.2026).",
+            "Dy prej tyre prekin shërbimet e akomodimit (ulje nga 15% në 7% ose 9%), ku për opcionin 9% propozohet zbatimi nga 1 janari 2027."
+          ],
+          "bullets": [
+            "EPA 1242 (30.10.2026): kalimi i shërbimeve të akomodimit nga 15% në 7%.",
+            "EPA 1251 (14.11.2026): normë e reduktuar 9% për shërbimet e akomodimit nga 1 janari 2027.",
+            "EPA 1248 (10.11.2026): normë 7% për karburantet motorike dhe 0% për barnat, pajisjet mjekësore dhe ushqimet bazë."
+          ]
+        },
+        {
+          "heading": "Shënim i rëndësishëm mbi statusin",
+          "paragraphs": [
+            "Këto janë propozime të grupeve të deputetëve, jo projektligje qeveritare, dhe Parlamenti ende nuk ka votuar për to. Normat e TVSH-së në programet kontabël dhe eFiskalizim nuk ndryshohen deri në miratimin dhe publikimin zyrtar në Gazetën Zyrtare."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "Çfarë duhet të bëjnë hotelet dhe apartamentet (veçanërisht në Ulqin)",
+        "items": [
+          "Modeloni çmimet dhe marzhin për vitin 2027 me dy skenarë — me normën 15% dhe me normën e ulur 7% / 9%.",
+          "Mos i ndryshoni normat aktuale të TVSH-së në sistemin kontabël dhe në arkat fiskale tani për tani.",
+          "Ndiqni shqyrtimin në komisionet parlamentare dhe tekstin përfundimtar."
+        ]
+      },
+      "ctaHeading": "Ju nevojitet një model tatimor për hotelin ose apartamentet tuaja?",
+      "ctaText": "Kontabilistët e Smart Finance në Ulqin ju ndihmojnë të llogaritni marzhin, të organizoni TVSH-në dhe të përgatiteni për sezonin 2027.",
+      "ctaButton": "Diskutoni me këshilltarin",
+      "ctaPrefillMessage": "Jam i interesuar për modelin e TVSH-së dhe çmimeve 2027 për akomodim turistik.",
+      "editorialSignature": "Përgatitur nga departamenti i kontabilitetit Smart Finance Doo, Ulqin",
+      "disclaimer": "Ky material bazohet në burim dytësor profesional (ePorezi) dhe nuk përbën këshillim individual tatimor.",
+      "sources": [
+        {
+          "label": "Pasqyra e projekteve EPA 1242, 1248, 1251 (ePorezi)",
+          "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+          "secondary": true
+        }
+      ]
+    },
+    "en": {
+      "seoTitle": "Montenegro Hotel VAT: 7% and 9% Proposals (EPA 1242–1251)",
+      "seoDescription": "Overview of parliamentary proposals EPA 1242, 1248, 1251 to cut hotel accommodation VAT (PDV) from 15% to 7% or 9%, proposed dates, and pricing actions.",
+      "dateLabel": "Dec 3, 2026 Overview (Oct–Nov MP Bills)",
+      "statusLabel": "MP Initiatives",
+      "categoryLabel": "Taxes & VAT (PDV)",
+      "audienceTags": ["Hotels", "Apartments", "Tourism & HoReCa"],
+      "title": "Hotel VAT in Montenegro: 7% and 9% Rate Reduction Initiatives",
+      "lead": "On December 3, portal ePorezi published an overview of three MP-submitted bills (not Government drafts), two of which propose cutting VAT (PDV) on accommodation services from 15% to 7% or 9%.",
+      "sections": [
+        {
+          "heading": "What the initiatives propose",
+          "paragraphs": [
+            "The overview covers three proposals in parliamentary procedure: EPA 1242 (Oct 30, 2026), EPA 1248 (Nov 10, 2026), and EPA 1251 (Nov 14, 2026).",
+            "Two address accommodation services (lowering VAT from 15% to 7% or 9%), with the 9% proposal slated for implementation starting January 1, 2027."
+          ],
+          "bullets": [
+            "EPA 1242 (Oct 30, 2026): reduce accommodation VAT from 15% to 7%.",
+            "EPA 1251 (Nov 14, 2026): reduced 9% rate for accommodation services from January 1, 2027.",
+            "EPA 1248 (Nov 10, 2026): 7% rate on motor fuels and 0% on medicines, medical devices, and basic food staples."
+          ]
+        },
+        {
+          "heading": "Important status clarification",
+          "paragraphs": [
+            "These are initiatives submitted by groups of MPs rather than Government bills, and Parliament has not voted on them. VAT rates in accounting software and eFiskalizacija cash registers must remain unchanged unless and until adopted and published in the Official Gazette."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "What hotels and apartment operators should do now",
+        "items": [
+          "Model 2027 room pricing and gross margins under both scenarios — keeping 15% and potential reduction to 7% or 9%.",
+          "Leave current VAT settings untouched in your accounting ERP and fiscal POS devices for now.",
+          "Monitor committee reviews and the final enacted text before publishing binding 2027 tax-inclusive contracts."
+        ]
+      },
+      "ctaHeading": "Need VAT and margin modeling for your hotel or apartments?",
+      "ctaText": "Smart Finance accountants in Ulcinj can help model 2027 pricing, set up compliant VAT records, and prepare for the upcoming season.",
+      "ctaButton": "Discuss with an Advisor",
+      "ctaPrefillMessage": "Interested in 2027 VAT and pricing modeling for hospitality accommodation.",
+      "editorialSignature": "Prepared by the Accounting Department, Smart Finance Doo, Ulcinj",
+      "disclaimer": "Compiled from secondary specialized source ePorezi; does not constitute individual tax advice.",
+      "sources": [
+        {
+          "label": "Overview of EPA 1242, 1248, 1251 (ePorezi)",
+          "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+          "secondary": true
+        }
+      ]
+    }
+  }
+}

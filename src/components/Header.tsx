@@ -11,6 +11,8 @@ interface HeaderProps {
   locale: Locale;
   onChangeLocale: (locale: Locale) => void;
   onOpenModal: (serviceTitle?: string) => void;
+  isSubpage?: boolean;
+  activeNav?: "analytics";
 }
 
 function FlagIcon({ code }: { code: Locale }) {
@@ -60,9 +62,14 @@ export default function Header({
   locale,
   onChangeLocale,
   onOpenModal,
+  isSubpage = false,
+  activeNav,
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolledPastHero, setScrolledPastHero] = useState(false);
+
+  const anchorPrefix = isSubpage ? "/" : "";
+  const analyticsHref = `/${locale}/analytics`;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -108,11 +115,17 @@ export default function Header({
         </Link>
 
         <nav className="office-nav" aria-label={t.nav.mainNavAria}>
-          <a href="#services">{t.nav.services}</a>
-          <a href="#workflow">{t.nav.workflow}</a>
-          <a href="#about">{t.nav.about}</a>
-          <a href="#industries">{t.nav.industries}</a>
-          <a href="#contacts">{t.nav.contacts}</a>
+          <a href={`${anchorPrefix}#services`}>{t.nav.services}</a>
+          <a href={`${anchorPrefix}#workflow`}>{t.nav.workflow}</a>
+          <a href={`${anchorPrefix}#about`}>{t.nav.about}</a>
+          <a href={`${anchorPrefix}#industries`}>{t.nav.industries}</a>
+          <Link
+            href={analyticsHref}
+            className={activeNav === "analytics" ? "office-nav__link--active" : undefined}
+          >
+            {t.nav.analytics}
+          </Link>
+          <a href={`${anchorPrefix}#contacts`}>{t.nav.contacts}</a>
         </nav>
 
         <div className="office-header__right">
@@ -194,11 +207,18 @@ export default function Header({
             ))}
           </div>
 
-          <a href="#services" onClick={() => setMobileMenuOpen(false)}>{t.nav.services}</a>
-          <a href="#workflow" onClick={() => setMobileMenuOpen(false)}>{t.nav.workflow}</a>
-          <a href="#about" onClick={() => setMobileMenuOpen(false)}>{t.nav.about}</a>
-          <a href="#industries" onClick={() => setMobileMenuOpen(false)}>{t.nav.industries}</a>
-          <a href="#contacts" onClick={() => setMobileMenuOpen(false)}>{t.nav.contacts}</a>
+          <a href={`${anchorPrefix}#services`} onClick={() => setMobileMenuOpen(false)}>{t.nav.services}</a>
+          <a href={`${anchorPrefix}#workflow`} onClick={() => setMobileMenuOpen(false)}>{t.nav.workflow}</a>
+          <a href={`${anchorPrefix}#about`} onClick={() => setMobileMenuOpen(false)}>{t.nav.about}</a>
+          <a href={`${anchorPrefix}#industries`} onClick={() => setMobileMenuOpen(false)}>{t.nav.industries}</a>
+          <Link
+            href={analyticsHref}
+            onClick={() => setMobileMenuOpen(false)}
+            className={activeNav === "analytics" ? "office-nav__link--active" : undefined}
+          >
+            {t.nav.analytics}
+          </Link>
+          <a href={`${anchorPrefix}#contacts`} onClick={() => setMobileMenuOpen(false)}>{t.nav.contacts}</a>
           <a
             href={`tel:+${t.contacts.phoneClean}`}
             className="office-mobile-menu__phone"

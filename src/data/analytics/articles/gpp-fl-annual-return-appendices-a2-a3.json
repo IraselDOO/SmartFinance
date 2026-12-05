@@ -1,0 +1,191 @@
+{
+  "slug": "gpp-fl-annual-return-appendices-a2-a3",
+  "briefSlug": "2026-12-04",
+  "publishedAt": "2026-12-04",
+  "checkedAt": "2026-12-04",
+  "status": "in_force",
+  "category": "reporting",
+  "relatedServiceId": "accounting",
+  "locales": {
+    "ru": {
+      "seoTitle": "Форма GPP-FL обновлена: приложения A2 и A3 (№167/26)",
+      "seoDescription": "Действует с 17 ноября 2026: изменения в годовой декларации физлиц GPP-FL (Сл. лист №167/26), новые приложения A2 и A3 и уточнение категорий предпринимателей.",
+      "dateLabel": "Действует с 17 ноября 2026",
+      "statusLabel": "Действует",
+      "categoryLabel": "Отчётность",
+      "audienceTags": ["Preduzetnik", "Физлица", "Годовая отчётность"],
+      "title": "Обновлена годовая декларация физлиц GPP-FL: добавлены приложения A2 и A3",
+      "lead": "Правила изменений в форму годовой декларации по подоходному налогу физических лиц (GPP-FL), опубликованные 9 ноября в Официальном вестнике №167/26, вступили в силу с 17 ноября 2026 года.",
+      "sections": [
+        {
+          "heading": "Что изменилось в форме отчётности",
+          "paragraphs": [
+            "В отличие от законопроектов, это уже действующий нормативный акт, который важно учитывать при подготовке годовой отчётности за 2026 год.",
+            "В структуру декларации GPP-FL добавлены новые приложения A2 и A3, а также уточнены категории самостоятельной деятельности."
+          ],
+          "bullets": [
+            "Публикация в Službeni list CG: 9 ноября 2026 года, №167/26.",
+            "Вступление в силу: 17 ноября 2026 года.",
+            "Добавлены приложения A2 и A3; уточнена классификация самостоятельной деятельности."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "Что проверить перед закрытием года",
+        "items": [
+          "Обновить рабочие шаблоны декларации GPP-FL в бухгалтерской программе и внутренних формах.",
+          "Проверить корректность классификации доходов предпринимателей (Preduzetnik) и иных категорий самостоятельной деятельности.",
+          "Синхронизировать данные годовых начислений, чтобы к сроку подачи декларации новые приложения заполнялись без ручных расхождений."
+        ]
+      },
+      "ctaHeading": "Нужна подготовка годовой отчётности и декларации GPP-FL?",
+      "ctaText": "Бухгалтеры Smart Finance ведут учёт Preduzetnik и физических лиц, проверяют коды доходов и сдают годовые декларации по актуальным формам.",
+      "ctaButton": "Обсудить сопровождение",
+      "ctaPrefillMessage": "Нужна помощь с годовой декларацией GPP-FL и проверкой приложений A2/A3.",
+      "editorialSignature": "Подготовлено отделом учёта Smart Finance Doo, Ульцинь",
+      "disclaimer": "Материал носит справочный характер и основан на данных правовой базы по состоянию на дату проверки.",
+      "sources": [
+        {
+          "label": "Текст и статус документа (правовая база Invero)",
+          "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+          "secondary": true
+        }
+      ]
+    },
+    "me": {
+      "seoTitle": "Ažurirana prijava GPP-FL: prilozi A2 i A3 (Sl. list 167/26)",
+      "seoDescription": "Na snazi od 17. novembra 2026: izmjene godišnje prijave GPP-FL (Sl. list br. 167/26), dodati prilozi A2 i A3 i precizirane kategorije samostalne djelatnosti.",
+      "dateLabel": "Na snazi od 17. novembra 2026",
+      "statusLabel": "Na snazi",
+      "categoryLabel": "Izvještavanje",
+      "audienceTags": ["Preduzetnik", "Fizička lica", "Godišnji obračun"],
+      "title": "Ažurirana godišnja prijava fizičkih lica GPP-FL: dodati prilozi A2 i A3",
+      "lead": "Pravilnik o izmjenama obrasca godišnje prijave poreza na dohodak fizičkih lica (GPP-FL), objavljen 9. novembra u Službenom listu br. 167/26, na snazi je od 17. novembra 2026. godine.",
+      "sections": [
+        {
+          "heading": "Šta je promijenjeno u obrascu prijave",
+          "paragraphs": [
+            "Za razliku od predloga zakona, ovo je propis koji je već stupio na snagu i direktno utiče na pripremu godišnjih prijava za 2026. godinu.",
+            "U obrazac GPP-FL dodati su novi prilozi A2 i A3, a precizirane su i kategorije samostalne djelatnosti."
+          ],
+          "bullets": [
+            "Objava u Službenom listu CG: 9. novembar 2026, br. 167/26.",
+            "Stupanje na snagu: 17. novembar 2026.",
+            "Dodati prilozi A2 i A3; precizirana klasifikacija samostalne djelatnosti."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "Šta provjeriti prije zatvaranja godine",
+        "items": [
+          "Ažurirati šablone obrasca GPP-FL u računovodstvenim evidencijama i internim tabelama.",
+          "Provjeriti klasifikaciju prihoda preduzetnika i ostalih kategorija samostalne djelatnosti.",
+          "Usaglasiti podatke godišnjih obračuna kako bi novi prilozi bili popunjeni bez naknadnih ispravki."
+        ]
+      },
+      "ctaHeading": "Treba vam priprema godišnjih izvještaja i GPP-FL prijave?",
+      "ctaText": "Računovođe Smart Finance vode poslovne knjige preduzetnika i fizičkih lica i podnose godišnje prijave po važećim obrascima.",
+      "ctaButton": "Zakažite konsultaciju",
+      "ctaPrefillMessage": "Potrebna mi je pomoć oko godišnje prijave GPP-FL i priloga A2/A3.",
+      "editorialSignature": "Pripremio sektor računovodstva Smart Finance Doo, Ulcinj",
+      "disclaimer": "Tekst je informativnog karaktera i zasnovan na podacima pravne baze na datum provjere.",
+      "sources": [
+        {
+          "label": "Tekst i status pravilnika (pravna baza Invero)",
+          "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+          "secondary": true
+        }
+      ]
+    },
+    "sq": {
+      "seoTitle": "Deklarata GPP-FL e përditësuar: shtojcat A2 dhe A3 (167/26)",
+      "seoDescription": "Në fuqi nga 17 nëntori 2026: ndryshimet në deklaratën vjetore GPP-FL (Gazeta Zyrtare nr. 167/26), shtojcat A2 dhe A3 dhe kategoritë e veprimtarisë së pavarur.",
+      "dateLabel": "Në fuqi nga 17 nëntori 2026",
+      "statusLabel": "Në fuqi",
+      "categoryLabel": "Raportimi",
+      "audienceTags": ["Preduzetnik", "Persona fizikë", "Raportimi vjetor"],
+      "title": "Përditësohet deklarata vjetore e personave fizikë GPP-FL: shtohen shtojcat A2 dhe A3",
+      "lead": "Rregullorja për ndryshimet në formularin e deklaratës vjetore të tatimit mbi të ardhurat e personave fizikë (GPP-FL), e publikuar më 9 nëntor në Gazetën Zyrtare nr. 167/26, ka hyrë në fuqi më 17 nëntor 2026.",
+      "sections": [
+        {
+          "heading": "Çfarë ka ndryshuar në formularin e deklaratës",
+          "paragraphs": [
+            "Ndryshe nga projektligjet, ky është një akt nënligjor tashmë në fuqi dhe ndikon drejtpërdrejt në përgatitjen e deklaratave vjetore për vitin 2026.",
+            "Në formularin GPP-FL janë shtuar shtojcat e reja A2 dhe A3 dhe janë saktësuar kategoritë e veprimtarisë së pavarur."
+          ],
+          "bullets": [
+            "Publikimi në Gazetën Zyrtare të MZ: 9 nëntor 2026, nr. 167/26.",
+            "Hyrja në fuqi: 17 nëntor 2026.",
+            "Janë shtuar shtojcat A2 dhe A3; është saktësuar klasifikimi i veprimtarisë së pavarur."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "Çfarë duhet verifikuar para mbylljes së vitit",
+        "items": [
+          "Përditësoni shabllonet e deklaratës GPP-FL në sistemin kontabël dhe tabelat e brendshme.",
+          "Kontrolloni saktësinë e klasifikimit të të ardhurave të sipërmarrësve (Preduzetnik) dhe kategorive të tjera të veprimtarisë së pavarur.",
+          "Rakordoni të dhënat vjetore që shtojcat e reja të plotësohen saktë brenda afatit."
+        ]
+      },
+      "ctaHeading": "Ju duhet përgatitja e raportimit vjetor dhe deklaratës GPP-FL?",
+      "ctaText": "Kontabilistët e Smart Finance mbajnë kontabilitetin e Preduzetnik dhe personave fizikë dhe dorëzojnë deklaratat vjetore sipas formularëve aktualë.",
+      "ctaButton": "Diskutoni shërbimin",
+      "ctaPrefillMessage": "Kam nevojë për asistencë me deklaratën vjetore GPP-FL dhe shtojcat A2/A3.",
+      "editorialSignature": "Përgatitur nga departamenti i kontabilitetit Smart Finance Doo, Ulqin",
+      "disclaimer": "Ky material është informues dhe bazohet në të dhënat e bazës ligjore në datën e verifikimit.",
+      "sources": [
+        {
+          "label": "Teksti dhe statusi i rregullores (baza ligjore Invero)",
+          "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+          "secondary": true
+        }
+      ]
+    },
+    "en": {
+      "seoTitle": "GPP-FL Annual Return Updated: Appendices A2 & A3 (167/26)",
+      "seoDescription": "In force since November 17, 2026: updates to Montenegro annual personal income tax return GPP-FL (Gazette No. 167/26), new Appendices A2 & A3, and entrepreneur categories.",
+      "dateLabel": "In force since November 17, 2026",
+      "statusLabel": "In Force",
+      "categoryLabel": "Reporting",
+      "audienceTags": ["Preduzetnik", "Individuals", "Annual Filing"],
+      "title": "Annual Personal Income Return GPP-FL Updated: Appendices A2 and A3 Added",
+      "lead": "The rulebook amending Montenegro's annual personal income tax return (GPP-FL), published November 9 in Official Gazette No. 167/26, entered into force on November 17, 2026.",
+      "sections": [
+        {
+          "heading": "What changed in the filing form",
+          "paragraphs": [
+            "Unlike draft bills, this rulebook is already active law and applies as taxpayers and accountants prepare 2026 annual filings.",
+            "Appendices A2 and A3 have been added to the GPP-FL return, alongside clarifications to self-employment activity categories."
+          ],
+          "bullets": [
+            "Published in Official Gazette of Montenegro: November 9, 2026 (No. 167/26).",
+            "Effective date: November 17, 2026.",
+            "Added Appendices A2 and A3; clarified classification of self-employed activities."
+          ]
+        }
+      ],
+      "actionBox": {
+        "title": "What to verify before year-end closing",
+        "items": [
+          "Update GPP-FL return templates in accounting software and internal working schedules.",
+          "Verify income classification for sole proprietors (Preduzetnik) and other self-employment categories.",
+          "Reconcile annual income records early so the new appendices can be populated accurately."
+        ]
+      },
+      "ctaHeading": "Need assistance preparing your 2026 GPP-FL return?",
+      "ctaText": "Smart Finance accountants manage sole-proprietor and personal tax filings and ensure full alignment with the updated return templates.",
+      "ctaButton": "Discuss Support",
+      "ctaPrefillMessage": "Looking for assistance with the updated GPP-FL annual return (Appendices A2/A3).",
+      "editorialSignature": "Prepared by the Accounting Department, Smart Finance Doo, Ulcinj",
+      "disclaimer": "For informational purposes only, based on legal database status as of the verification date.",
+      "sources": [
+        {
+          "label": "Rulebook text and status (Invero legal database)",
+          "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+          "secondary": true
+        }
+      ]
+    }
+  }
+}

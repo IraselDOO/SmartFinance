@@ -10,6 +10,7 @@ interface LeadModalProps {
   isOpen: boolean;
   onClose: () => void;
   defaultService?: string;
+  defaultMessage?: string;
 }
 
 export default function LeadModal({
@@ -18,6 +19,7 @@ export default function LeadModal({
   isOpen,
   onClose,
   defaultService,
+  defaultMessage,
 }: LeadModalProps) {
   const { modal, servicesSection, contacts } = t;
   const firstServiceTitle = servicesSection.items[0].title;
@@ -27,7 +29,7 @@ export default function LeadModal({
     name: "",
     contact: "",
     service: isCostInquiry ? firstServiceTitle : defaultService,
-    message: "",
+    message: defaultMessage || "",
   });
 
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
@@ -38,8 +40,12 @@ export default function LeadModal({
       !defaultService || defaultService === modal.costInquiryKey
         ? firstServiceTitle
         : defaultService;
-    setFormData((prev) => ({ ...prev, service: nextService }));
-  }, [defaultService, modal.costInquiryKey, firstServiceTitle]);
+    setFormData((prev) => ({
+      ...prev,
+      service: nextService,
+      message: defaultMessage !== undefined ? defaultMessage : prev.message,
+    }));
+  }, [defaultService, defaultMessage, isOpen, modal.costInquiryKey, firstServiceTitle]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {

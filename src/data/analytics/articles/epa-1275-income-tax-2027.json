@@ -1,0 +1,215 @@
+{
+  "slug": "epa-1275-income-tax-2027",
+  "briefSlug": "2026-12-04",
+  "publishedAt": "2026-12-04",
+  "checkedAt": "2026-12-04",
+  "status": "draft_bill",
+  "category": "payroll",
+  "relatedServiceId": "consulting",
+  "locales": {
+    "ru": {
+      "seoTitle": "EPA 1275: отмена ставки НДФЛ 15% на зарплаты с 2027",
+      "seoDescription": "Разбор правительственного законопроекта EPA 1275 (2 декабря 2026): шкала подоходного налога 0% / 9% вместо 15% свыше €1 000, расчёт на €1 500 и действия для бизнеса.",
+      "dateLabel": "2–3 декабря 2026",
+      "statusLabel": "Законопроект EPA 1275",
+      "categoryLabel": "Зарплаты и НДФЛ",
+      "audienceTags": ["DOO", "Preduzetnik", "Работодатели"],
+      "title": "Предлагается убрать ставку подоходного налога 15% для зарплат с 2027 года",
+      "lead": "2 декабря 2026 года правительственный законопроект EPA 1275 поступил в Скупщину Черногории. Документ предлагает заменить верхнюю ставку 15% для доходов свыше €1 000 на 9% с 1 января 2027 года.",
+      "sections": [
+        {
+          "heading": "Что именно предлагает законопроект",
+          "paragraphs": [
+            "Согласно тексту правительственного проекта EPA 1275, поступившего в парламент 2 декабря, предлагается упростить шкалу подоходного налога с заработной платы. Для части облагаемого дохода свыше €1 000 вместо действующей ставки 15% предусмотрена ставка 9%.",
+            "Предлагаемая дата начала применения — 1 января 2027 года, при условии что закон будет принят Скупщиной и опубликован в установленном порядке."
+          ],
+          "table": {
+            "headers": ["Часть облагаемого дохода (брутто)", "Действующая шкала в тексте проекта", "Предлагаемая шкала"],
+            "rows": [
+              ["До €700", "0%", "0%"],
+              ["€700–1 000", "9%", "9%"],
+              ["Свыше €1 000", "15%", "9%"]
+            ]
+          }
+        }
+      ],
+      "exampleBox": {
+        "title": "Контрольный расчёт на €1 500 облагаемого дохода (брутто)",
+        "text": "При облагаемом доходе €1 500 (брутто) налог по указанной в проекте шкале составляет €102 по действующей сетке (0% с первых €700 + 9% с €300 + 15% с €500) и €72 по проекту (0% с первых €700 + 9% с €800). Разница — €30 в месяц без учёта муниципального приреза (prirez) и иных начислений."
+      },
+      "actionBox": {
+        "title": "Что делать бухгалтерии и руководителю сейчас",
+        "items": [
+          "Подготовить два сценария расчёта зарплат на январь 2027 года для должностей с доходом свыше €1 000.",
+          "Действующие настройки расчёта и удержаний в учётной системе пока сохранить без изменений до принятия закона.",
+          "Отслеживать голосование в Скупщине и публикацию итоговой редакции перед январским начислением."
+        ]
+      },
+      "ctaHeading": "Нужен пересчёт бюджета ФОТ на 2027 год?",
+      "ctaText": "Команда Smart Finance подготовит расчёт зарплатной нагрузки по вашим ставкам и обновит параметры IOPPD после вступления поправок в силу.",
+      "ctaButton": "Запросить расчёт с бухгалтером",
+      "ctaPrefillMessage": "Интересует расчёт ФОТ на 2027 год в связи с законопроектом EPA 1275.",
+      "editorialSignature": "Подготовлено отделом учёта Smart Finance Doo, Ульцинь",
+      "disclaimer": "Материал носит информационный характер; закон находится на стадии законопроекта и не является индивидуальной налоговой консультацией.",
+      "sources": [
+        {
+          "label": "Текст законопроекта EPA 1275 (Скупщина Черногории)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      ]
+    },
+    "me": {
+      "seoTitle": "EPA 1275: ukidanje stope poreza 15% na zarade od 2027",
+      "seoDescription": "Analiza predloga zakona EPA 1275 (2. decembar 2026): skala poreza na dohodak 0% / 9% umjesto 15% preko €1 000, primjer na €1 500 i koraci za poslodavce.",
+      "dateLabel": "2–3. decembar 2026",
+      "statusLabel": "Predlog zakona EPA 1275",
+      "categoryLabel": "Zarade i porez na dohodak",
+      "audienceTags": ["DOO", "Preduzetnik", "Poslodavci"],
+      "title": "Predlaže se ukidanje stope poreza na dohodak od 15% na zarade od 2027. godine",
+      "lead": "Dana 2. decembra 2026. Vladin predlog zakona EPA 1275 upućen je Skupštini Crne Gore. Predlaže se zamjena stope od 15% na dio zarade preko €1 000 stopom od 9% počev od 1. januara 2027.",
+      "sections": [
+        {
+          "heading": "Šta predviđa predlog zakona",
+          "paragraphs": [
+            "Prema tekstu Vladinog predloga EPA 1275, koji je u skupštinsku proceduru ušao 2. decembra, predlaže se pojednostavljenje skale poreza na dohodak od zarada. Za dio oporezivog dohotka iznad €1 000 umjesto sadašnjih 15% predlaže se stopa od 9%.",
+            "Predloženi datum primjene je 1. januar 2027. godine, pod uslovom da Skupština usvoji zakon."
+          ],
+          "table": {
+            "headers": ["Dio oporezivog dohotka (bruto)", "Važeća skala u tekstu predloga", "Predložena skala"],
+            "rows": [
+              ["Do €700", "0%", "0%"],
+              ["€700–1 000", "9%", "9%"],
+              ["Preko €1 000", "15%", "9%"]
+            ]
+          }
+        }
+      ],
+      "exampleBox": {
+        "title": "Primjer obračuna na €1 500 oporezivog bruto dohotka",
+        "text": "Pri oporezivom bruto dohotku od €1 500 porez po skali iz predloga iznosi €102 po sadašnjoj skali (0% na prvih €700 + 9% na €300 + 15% na €500) i €72 po predlogu (0% na prvih €700 + 9% na €800). Razlika je €30 mjesečno bez prireza i ostalih obračuna."
+      },
+      "actionBox": {
+        "title": "Šta poslodavac i računovodstvo treba da urade sada",
+        "items": [
+          "Pripremiti dva scenarija obračuna zarada za januar 2027. za pozicije sa zaradom preko €1 000.",
+          "Važeće postavke obračuna u računovodstvenom programu zadržati bez izmjena do usvajanja zakona.",
+          "Pratiti usvajanje u Skupštini i objavu konačnog teksta prije januarskog obračuna."
+        ]
+      },
+      "ctaHeading": "Potreban vam je proračun budžeta zarada za 2027?",
+      "ctaText": "Tim Smart Finance će pripremiti obračun troškova zarada prema vašoj strukturi zaposlenih i prilagoditi IOPPD obrasce nakon stupanja propisa na snagu.",
+      "ctaButton": "Zatražite proračun sa računovođom",
+      "ctaPrefillMessage": "Zanima me proračun zarada za 2027. u vezi sa predlogom zakona EPA 1275.",
+      "editorialSignature": "Pripremio sektor računovodstva Smart Finance Doo, Ulcinj",
+      "disclaimer": "Tekst je informativnog karaktera; radi se o predlogu zakona i ne predstavlja pojedinačni poreski savjet.",
+      "sources": [
+        {
+          "label": "Tekst predloga zakona EPA 1275 (Skupština Crne Gore)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      ]
+    },
+    "sq": {
+      "seoTitle": "EPA 1275: heqja e normës 15% të tatimit mbi pagat 2027",
+      "seoDescription": "Analiza e projektligjit EPA 1275 (2 dhjetor 2026): shkalla e tatimit mbi pagat 0% / 9% në vend të 15% mbi €1 000, shembulli për €1 500 dhe hapat për punëdhënësit.",
+      "dateLabel": "2–3 dhjetor 2026",
+      "statusLabel": "Projektligji EPA 1275",
+      "categoryLabel": "Pagat dhe tatimi",
+      "audienceTags": ["DOO", "Preduzetnik", "Punëdhënës"],
+      "title": "Propozohet heqja e normës 15% të tatimit mbi të ardhurat për pagat nga viti 2027",
+      "lead": "Më 2 dhjetor 2026 projektligji qeveritar EPA 1275 u dorëzua në Parlamentin e Malit të Zi. Dokumenti propozon zëvendësimin e normës 15% mbi €1 000 me 9% duke filluar nga 1 janari 2027.",
+      "sections": [
+        {
+          "heading": "Çfarë propozon konkretisht projektligji",
+          "paragraphs": [
+            "Sipas tekstit të projektligjit EPA 1275 të dorëzuar në Parlament më 2 dhjetor, propozohet thjeshtimi i shkallës së tatimit mbi të ardhurat nga pagat. Për pjesën e të ardhurave të tatueshme mbi €1 000, në vend të normës aktuale 15%, parashikohet norma 9%.",
+            "Data e propozuar e zbatimit është 1 janari 2027, me kusht që ligji të miratohet nga Parlamenti."
+          ],
+          "table": {
+            "headers": ["Pjesa e të ardhurës së tatueshme (bruto)", "Shkalla aktuale në tekstin e projektit", "Shkalla e propozuar"],
+            "rows": [
+              ["Deri në €700", "0%", "0%"],
+              ["€700–1 000", "9%", "9%"],
+              ["Mbi €1 000", "15%", "9%"]
+            ]
+          }
+        }
+      ],
+      "exampleBox": {
+        "title": "Shembull llogaritjeje për €1 500 të ardhura të tatueshme bruto",
+        "text": "Për të ardhura të tatueshme bruto €1 500, tatimi sipas shkallës së projektit është €102 tani (0% për €700 e para + 9% për €300 + 15% për €500) dhe €72 sipas propozimit (0% për €700 e para + 9% për €800). Diferenca është €30 në muaj pa shtesën komunale (prirez) dhe llogaritje të tjera."
+      },
+      "actionBox": {
+        "title": "Çfarë duhet të bëjë biznesi dhe kontabiliteti tani",
+        "items": [
+          "Përgatitni dy skenarë llogaritjeje pagash për janarin 2027 për pozicionet me të ardhura mbi €1 000.",
+          "Ruani cilësimet ekzistuese të llogaritjes në sistem derisa ligji të miratohet zyrtarisht.",
+          "Ndiqni votimin në Parlament dhe tekstin përfundimtar para llogaritjes së pagave të janarit."
+        ]
+      },
+      "ctaHeading": "Ju duhet llogaritja e buxhetit të pagave për vitin 2027?",
+      "ctaText": "Ekipi i Smart Finance përgatit simulimin e kostos së pagave për kompaninë tuaj dhe përditëson deklaratat IOPPD pas hyrjes në fuqi.",
+      "ctaButton": "Kërkoni llogaritje me kontabilistin",
+      "ctaPrefillMessage": "Jam i interesuar për llogaritjen e pagave 2027 lidhur me projektligjin EPA 1275.",
+      "editorialSignature": "Përgatitur nga departamenti i kontabilitetit Smart Finance Doo, Ulqin",
+      "disclaimer": "Ky material është informues; bëhet fjalë për projektligj dhe nuk përbën këshillim individual tatimor.",
+      "sources": [
+        {
+          "label": "Teksti i projektligjit EPA 1275 (Parlamenti i Malit të Zi)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      ]
+    },
+    "en": {
+      "seoTitle": "EPA 1275: Cutting the 15% Salary Income Tax Rate for 2027",
+      "seoDescription": "Breakdown of Montenegro draft bill EPA 1275 (Dec 2, 2026): replacing the 15% salary PIT bracket above €1,000 with 9%, €1,500 calculation example, and employer actions.",
+      "dateLabel": "December 2–3, 2026",
+      "statusLabel": "Draft Bill EPA 1275",
+      "categoryLabel": "Payroll & Income Tax",
+      "audienceTags": ["DOO", "Preduzetnik", "Employers"],
+      "title": "Proposal to Eliminate the 15% Personal Income Tax Bracket on Salaries for 2027",
+      "lead": "On December 2, 2026, government draft bill EPA 1275 was submitted to the Parliament of Montenegro. It proposes reducing the 15% bracket on taxable salary income above €1,000 to 9% starting January 1, 2027.",
+      "sections": [
+        {
+          "heading": "What the draft bill proposes",
+          "paragraphs": [
+            "According to the text of government draft bill EPA 1275 submitted to Parliament on December 2, the progressive salary income tax schedule would be flattened above €700. For taxable income exceeding €1,000, the current 15% rate would be replaced by 9%.",
+            "The proposed effective date is January 1, 2027, contingent on parliamentary adoption and official publication."
+          ],
+          "table": {
+            "headers": ["Taxable Gross Income Portion", "Current Scale in Draft Text", "Proposed Scale"],
+            "rows": [
+              ["Up to €700", "0%", "0%"],
+              ["€700–1,000", "9%", "9%"],
+              ["Over €1,000", "15%", "9%"]
+            ]
+          }
+        }
+      ],
+      "exampleBox": {
+        "title": "Illustrative calculation on €1,500 taxable gross salary",
+        "text": "On €1,500 of taxable gross salary, tax under the scale quoted in the draft is €102 currently (0% on the first €700 + 9% on €300 + 15% on €500) versus €72 under the proposal (0% on the first €700 + 9% on €800) — a €30 monthly difference before municipal surtax (prirez) and other payroll items."
+      },
+      "actionBox": {
+        "title": "What employers and finance teams should do now",
+        "items": [
+          "Prepare two January 2027 payroll budget scenarios for roles with taxable income above €1,000.",
+          "Keep existing payroll and withholding settings unchanged in your accounting software until the law is enacted.",
+          "Track the parliamentary vote and final gazetted text prior to running January payroll."
+        ]
+      },
+      "ctaHeading": "Need a 2027 payroll cost model for your company?",
+      "ctaText": "Smart Finance accountants can run scenario calculations for your team and align your IOPPD filings once any amendments take effect.",
+      "ctaButton": "Request a Calculation",
+      "ctaPrefillMessage": "Interested in 2027 payroll modeling regarding draft bill EPA 1275.",
+      "editorialSignature": "Prepared by the Accounting Department, Smart Finance Doo, Ulcinj",
+      "disclaimer": "For informational purposes only; this covers a draft bill and does not constitute individual tax advice.",
+      "sources": [
+        {
+          "label": "Draft bill text EPA 1275 (Parliament of Montenegro)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      ]
+    }
+  }
+}

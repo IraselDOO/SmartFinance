@@ -7,43 +7,12 @@ import Services from "@/components/Services";
 import Workflow from "@/components/Workflow";
 import About from "@/components/About";
 import TargetAudience from "@/components/TargetAudience";
+import AnalyticsPreview from "@/components/AnalyticsPreview";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import LeadModal from "@/components/LeadModal";
 import { Locale, TRANSLATIONS } from "@/data/content";
-
-function detectBrowserLocale(): Locale {
-  if (typeof window === "undefined") return "en";
-
-  const langs =
-    window.navigator.languages && window.navigator.languages.length > 0
-      ? window.navigator.languages
-      : [window.navigator.language || "en"];
-
-  for (const raw of langs) {
-    const code = raw.toLowerCase();
-    if (
-      code.startsWith("me") ||
-      code.startsWith("cnr") ||
-      code.startsWith("sr") ||
-      code.startsWith("hr") ||
-      code.startsWith("bs")
-    ) {
-      return "me";
-    }
-    if (code.startsWith("sq") || code.startsWith("al")) {
-      return "sq";
-    }
-    if (code.startsWith("ru") || code.startsWith("uk") || code.startsWith("be")) {
-      return "ru";
-    }
-    if (code.startsWith("en")) {
-      return "en";
-    }
-  }
-
-  return "en";
-}
+import { detectBrowserLocale } from "@/data/locale";
 
 export default function Home() {
   const [locale, setLocale] = useState<Locale>("en");
@@ -53,12 +22,7 @@ export default function Home() {
   const [selectedService, setSelectedService] = useState<string>(t.modal.costInquiryKey);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem("sf_locale_v2") as Locale | null;
-    if (saved && saved in TRANSLATIONS) {
-      setLocale(saved);
-    } else {
-      setLocale(detectBrowserLocale());
-    }
+    setLocale(detectBrowserLocale());
   }, []);
 
   useEffect(() => {
@@ -98,9 +62,11 @@ export default function Home() {
 
       <TargetAudience t={t} />
 
+      <AnalyticsPreview locale={locale} />
+
       <ContactSection t={t} locale={locale} />
 
-      <Footer t={t} />
+      <Footer t={t} locale={locale} />
 
       <LeadModal
         t={t}

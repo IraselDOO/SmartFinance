@@ -1,0 +1,814 @@
+{
+  "slug": "2026-12-04",
+  "issueNumber": 1,
+  "publishedAt": "2026-12-04",
+  "periodStart": "2026-11-27",
+  "periodEnd": "2026-12-03",
+  "featuredArticleSlugs": [
+    "epa-1275-income-tax-2027",
+    "hotel-vat-7-9-percent-initiatives",
+    "gpp-fl-annual-return-appendices-a2-a3"
+  ],
+  "locales": {
+    "ru": {
+      "seoTitle": "Нормативная аналитика Черногории: выпуск от 4 декабря 2026 | Smart Finance",
+      "seoDescription": "Что меняется для бизнеса Черногории (27 ноября — 3 декабря 2026): законопроект EPA 1275 по НДФЛ, инициативы по НДС для отелей 7%/9%, форма GPP-FL, повестка Скупщины и данные MONSTAT.",
+      "eyebrow": "SMART FINANCE / УЛЬЦИНЬ · ВЫПУСК №1",
+      "title": "Что меняется для бизнеса Черногории",
+      "periodLabel": "27 ноября — 3 декабря 2026",
+      "publishedLabel": "Выпуск от 4 декабря 2026",
+      "lead": "Налоги, расчёт зарплаты, регулирование и подготовка к 2027 году.",
+      "featuredSectionTitle": "01 / Главное для бизнеса и учёта",
+      "featuredItem": {
+        "dateLabel": "2–3 декабря · Законопроект EPA 1275",
+        "status": "draft_bill",
+        "statusLabel": "Законопроект",
+        "category": "payroll",
+        "title": "Предлагается убрать ставку подоходного налога 15% для зарплат",
+        "summary": "Правительственный проект поступил в парламент 2 декабря. Предлагаемая дата применения — 1 января 2027 года, при условии принятия закона.",
+        "table": {
+          "headers": ["Часть облагаемого дохода (брутто)", "Действующая шкала в тексте проекта", "Предлагаемая"],
+          "rows": [
+            ["До €700", "0%", "0%"],
+            ["€700–1 000", "9%", "9%"],
+            ["Свыше €1 000", "15%", "9%"]
+          ]
+        },
+        "exampleLabel": "Пример:",
+        "exampleText": "при облагаемом доходе €1 500 (брутто) налог по указанной шкале составил бы €102 сейчас и €72 по проекту. Разница €30 в месяц без учёта муниципального приреза (prirez) и иных начислений.",
+        "actionPrefix": "Действие:",
+        "action": "подготовить сценарии расчёта зарплат на январь; действующие настройки пока сохранить.",
+        "articleSlug": "epa-1275-income-tax-2027",
+        "source": {
+          "label": "Текст проекта в парламенте (EPA 1275)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      },
+      "regulationSectionTitle": "02 / Налоги и регулирование",
+      "regulationItems": [
+        {
+          "id": "hotel-vat",
+          "dateLabel": "Обзор 3 дек · Инициативы EPA 1242, 1248, 1251 (окт.–нояб.)",
+          "status": "draft_bill",
+          "statusLabel": "Инициативы",
+          "category": "taxes",
+          "title": "НДС для гостиниц: варианты 7% и 9%",
+          "summary": "Портал ePorezi опубликовал обзор двух депутатских инициатив (не проектов Правительства) по снижению PDV на услуги размещения с 15% до 7% или 9%. Для варианта 9% предложено применение с января 2027 года; отдельная инициатива касается топлива, лекарств и продуктов.",
+          "actionPrefix": "Действие:",
+          "action": "гостиницам и апартаментам подготовить варианты цен и маржи; ставки в учётной системе пока не менять.",
+          "articleSlug": "hotel-vat-7-9-percent-initiatives",
+          "source": {
+            "label": "Обзор проектов EPA 1242, 1248, 1251",
+            "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+            "secondary": true
+          }
+        },
+        {
+          "id": "min-cit",
+          "dateLabel": "3 декабря · Парламентская повестка",
+          "status": "parliament_agenda",
+          "statusLabel": "Комитет Скупщины",
+          "category": "taxes",
+          "title": "Минимальный корпоративный налог",
+          "summary": "В повестке Законодательного комитета (180-е заседание) — четыре поправки к проекту о минимальном налоге на прибыль юридических лиц.",
+          "actionPrefix": "Действие:",
+          "action": "отслеживать окончательный текст и критерии применимости; обязанность для обычных малых DOO этим сообщением не установлена.",
+          "source": {
+            "label": "Повестка 180-го заседания комитета",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "euro-model",
+          "dateLabel": "3 декабря · Концепция реформы",
+          "status": "guidance",
+          "statusLabel": "Ориентир политики",
+          "category": "regulation",
+          "title": "Euro model: направление налоговой реформы",
+          "summary": "Премьер-министр представил экономическую концепцию на круглом столе. Она продолжает программы Evropa sad и предусматривает опору на косвенное налогообложение.",
+          "actionPrefix": "Действие:",
+          "action": "учитывать возможные изменения налоговой нагрузки при бюджетировании 2027 года; само выступление новых норм не вводит.",
+          "source": {
+            "label": "Сообщение Правительства Черногории",
+            "url": "https://www.gov.me/clanak/predsjednik-vlade-na-ekonomskom-fakultetu-okrugli-sto-euro-model-iz-ugla-ekonomske-nauke-koristi-troskovi-i-izazovi"
+          }
+        }
+      ],
+      "parliamentSectionTitle": "03 / На контроле в парламенте и правительстве",
+      "parliamentIntro": "Вопросы, включённые в повестку Законодательного комитета Скупщины и заседаний Правительства на этой неделе — отслеживаем финальные тексты к принятию.",
+      "parliamentItems": [
+        {
+          "id": "foreigners-law",
+          "dateLabel": "3 декабря · Комитет Скупщины",
+          "title": "Закон об иностранцах: 34 поправки правительства",
+          "summary": "В повестке 180-го заседания Законодательного комитета рассмотрены 34 правительственные поправки к проекту Закона об иностранцах.",
+          "note": "Контролировать сроки разрешений сотрудников; окончательные условия уточняются после публикации итогового текста.",
+          "source": {
+            "label": "Повестка Законодательного комитета",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "tourism-law",
+          "dateLabel": "3 декабря · Комитет Скупщины",
+          "title": "Проект закона о туризме и гостинично-ресторанной деятельности",
+          "summary": "Законопроект включён в повестку Законодательного комитета в преддверии подготовки к туристическому сезону 2027 года.",
+          "note": "Для бизнеса в Ульцине и на побережье: отслеживаем принятие и новые отраслевые требования к объектам.",
+          "source": {
+            "label": "Повестка Законодательного комитета",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "consumer-protection",
+          "dateLabel": "2–3 декабря · Правительство ЧГ",
+          "title": "Дополнения к закону о защите прав потребителей",
+          "summary": "Правительство рассмотрело проект дополнений к Закону о защите потребителей на телефонном заседании 2 декабря.",
+          "note": "Торговым и сервисным компаниям: следим за публикацией текста и введением новых обязанностей.",
+          "source": {
+            "label": "Сообщение Правительства ЧГ",
+            "url": "https://www.gov.me/clanak/saopstenje-o-odlukama-vlade-crne-gore-donijetim-na-telefonskoj-sjednici-odrzanoj-2-decembra-2026-godine"
+          }
+        }
+      ],
+      "practiceSectionTitle": "04 / Практика учёта и календарь",
+      "practiceItems": [
+        {
+          "id": "gpp-fl",
+          "dateLabel": "Действует с 17 ноября · Сл. лист №167/26",
+          "status": "in_force",
+          "statusLabel": "Действует",
+          "category": "reporting",
+          "title": "Обновлена годовая декларация физлиц GPP-FL",
+          "summary": "Правила опубликованы 9 ноября (№167/26). В форму добавлены приложения A2 и A3, уточнены категории самостоятельной деятельности.",
+          "actionPrefix": "Действие:",
+          "action": "проверить шаблоны деклараций и классификацию доходов предпринимателей перед годовой отчётностью.",
+          "articleSlug": "gpp-fl-annual-return-appendices-a2-a3",
+          "source": {
+            "label": "Текст и статус документа (правовая база)",
+            "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+            "secondary": true
+          }
+        },
+        {
+          "id": "ioppd-dec15",
+          "dateLabel": "15 декабря · Плановый срок",
+          "status": "deadline",
+          "statusLabel": "Срок отчётности",
+          "category": "calendar",
+          "title": "PDV и IOPPD за ноябрь",
+          "summary": "Профильный налоговый календарь указывает 15 декабря как срок подачи ежемесячной декларации PDV (для плательщиков НДС), отчёта IOPPD и уплаты взносов за ноябрь.",
+          "actionPrefix": "Действие:",
+          "action": "собрать первичку и данные о начислениях, сверить платежи и подтвердить применимость сроков для каждой компании.",
+          "source": {
+            "label": "Налоговый календарь",
+            "url": "https://eporezi.me/poreski-kalendar",
+            "secondary": true
+          }
+        },
+        {
+          "id": "year-end-2026",
+          "dateLabel": "Практическая памятка · Рекомендация",
+          "status": "guidance",
+          "statusLabel": "Памятка",
+          "category": "calendar",
+          "title": "Закрытие 2026 года",
+          "summary": "Запланировать сверку банковских счетов, дебиторской и кредиторской задолженности, инвентаризацию, проверку основных средств и полноты первичных документов.",
+          "actionPrefix": "Действие:",
+          "action": "согласовать с бухгалтером график передачи закрывающей первички за декабрь."
+        }
+      ],
+      "economySectionTitle": "05 / Экономика в цифрах",
+      "economyItems": [
+        {
+          "value": "€1 044",
+          "label": "Средняя чистая зарплата в октябре, +2,8% за год.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "30 ноября",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4470"
+        },
+        {
+          "value": "+4,9%",
+          "label": "Реальный рост ВВП в III квартале.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "30 ноября",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4471"
+        },
+        {
+          "value": "+2,9%",
+          "label": "Рост внешней торговли товарами за январь–октябрь (предварительные данные).",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "27 ноября",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4469"
+        }
+      ],
+      "ctaHeading": "Нужно проверить, как эти изменения влияют на ваш бизнес?",
+      "ctaText": "Бухгалтеры Smart Finance в Ульцине рассчитают сценарий зарплат на 2027 год, сверят статус деклараций и помогут подготовиться к закрытию года.",
+      "ctaButton": "Обсудить с бухгалтером",
+      "ctaPrefillMessage": "Вопрос по выпуску №1 Нормативной аналитики (27 ноя — 3 дек 2026).",
+      "methodologyTitle": "Как мы готовим аналитику",
+      "methodologyText": "Выпуск составлен отделом учёта Smart Finance Doo (Ульцинь) на основе публикаций Скупщины Черногории (zakoni.skupstina.me), Правительства (gov.me), Službeni list CG, MONSTAT и профильных правовых баз. Действующие нормы, законопроекты и практические памятки строго разделены; вторичные источники отмечены отдельно.",
+      "disclaimer": "Материал носит информационный характер и не является индивидуальной налоговой или юридической консультацией."
+    },
+    "me": {
+      "seoTitle": "Regulatorna analitika Crne Gore: izdanje 4. decembar 2026 | Smart Finance",
+      "seoDescription": "Šta se mijenja za biznis u Crnoj Gori (27. novembar – 3. decembar 2026): predlog EPA 1275 za porez na dohodak, inicijative za PDV u hotelima 7%/9%, GPP-FL i podaci MONSTAT-a.",
+      "eyebrow": "SMART FINANCE / ULCINJ · IZDANJE BR. 1",
+      "title": "Šta se mijenja za biznis u Crnoj Gori",
+      "periodLabel": "27. novembar – 3. decembar 2026",
+      "publishedLabel": "Izdanje od 4. decembra 2026",
+      "lead": "Porezi, obračun zarada, regulativa i priprema za 2027. godinu.",
+      "featuredSectionTitle": "01 / Ključno za biznis i računovodstvo",
+      "featuredItem": {
+        "dateLabel": "2–3. decembar · Predlog zakona EPA 1275",
+        "status": "draft_bill",
+        "statusLabel": "Predlog zakona",
+        "category": "payroll",
+        "title": "Predlaže se ukidanje stope poreza na dohodak od 15% na zarade",
+        "summary": "Vladin predlog upućen je Skupštini 2. decembra. Predložena primjena je od 1. januara 2027. godine, pod uslovom usvajanja zakona.",
+        "table": {
+          "headers": ["Dio oporezivog dohotka (bruto)", "Važeća skala u tekstu predloga", "Predložena"],
+          "rows": [
+            ["Do €700", "0%", "0%"],
+            ["€700–1 000", "9%", "9%"],
+            ["Preko €1 000", "15%", "9%"]
+          ]
+        },
+        "exampleLabel": "Primjer:",
+        "exampleText": "pri oporezivom bruto dohotku od €1 500 porez po navedenoj skali iznosi €102 sada i €72 po predlogu. Razlika je €30 mjesečno bez prireza i ostalih obračuna.",
+        "actionPrefix": "Korak:",
+        "action": "pripremiti scenarije obračuna zarada za januar; važeće postavke za sada zadržati.",
+        "articleSlug": "epa-1275-income-tax-2027",
+        "source": {
+          "label": "Tekst predloga u Skupštini (EPA 1275)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      },
+      "regulationSectionTitle": "02 / Porezi i regulativa",
+      "regulationItems": [
+        {
+          "id": "hotel-vat",
+          "dateLabel": "Pregled 3. dec · Predlozi EPA 1242, 1248, 1251 (okt–nov)",
+          "status": "draft_bill",
+          "statusLabel": "Inicijative",
+          "category": "taxes",
+          "title": "PDV za hotele: opcije 7% i 9%",
+          "summary": "Stručni portal ePorezi objavio je pregled dvije poslaničke inicijative (ne predloga Vlade) za smanjenje stope PDV-a na usluge smještaja sa 15% na 7% ili 9%. Za opciju 9% predložena je primjena od januara 2027; odvojena inicijativa odnosi se na gorivo, ljekove i osnovne namirnice.",
+          "actionPrefix": "Korak:",
+          "action": "hoteli i izdavaoci smještaja da pripreme scenarije cijena i marže; stope u programu za sada ne mijenjati.",
+          "articleSlug": "hotel-vat-7-9-percent-initiatives",
+          "source": {
+            "label": "Pregled predloga EPA 1242, 1248, 1251",
+            "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+            "secondary": true
+          }
+        },
+        {
+          "id": "min-cit",
+          "dateLabel": "3. decembar · Skupštinska agenda",
+          "status": "parliament_agenda",
+          "statusLabel": "Odbor Skupštine",
+          "category": "taxes",
+          "title": "Minimalni porez na dobit pravnih lica",
+          "summary": "Na dnevnom redu Zakonodavnog odbora (180. sjednica) nalaze se četiri amandmana na predlog zakona o minimalnom porezu na dobit pravnih lica.",
+          "actionPrefix": "Korak:",
+          "action": "pratiti konačni tekst i kriterijume primjene; ovim saopštenjem nije uvedena nova obaveza za standardne male DOO.",
+          "source": {
+            "label": "Dnevni red 180. sjednice odbora",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "euro-model",
+          "dateLabel": "3. decembar · Koncept reforme",
+          "status": "guidance",
+          "statusLabel": "Smjernica politike",
+          "category": "regulation",
+          "title": "Euro model: pravac poreske reforme",
+          "summary": "Predsjednik Vlade predstavio je ekonomski koncept na okruglom stolu. Nastavlja programe Evropa sad i predviđa jače oslanjanje na indirektno oporezivanje.",
+          "actionPrefix": "Korak:",
+          "action": "uzeti u obzir moguće promjene poreskog opterećenja pri budžetiranju za 2027; samo izlaganje ne uvodi nove propise.",
+          "source": {
+            "label": "Saopštenje Vlade Crne Gore",
+            "url": "https://www.gov.me/clanak/predsjednik-vlade-na-ekonomskom-fakultetu-okrugli-sto-euro-model-iz-ugla-ekonomske-nauke-koristi-troskovi-i-izazovi"
+          }
+        }
+      ],
+      "parliamentSectionTitle": "03 / Na praćenju u Skupštini i Vladi",
+      "parliamentIntro": "Pitanja uvrštena na dnevni red Zakonodavnog odbora Skupštine i sjednica Vlade ove sedmice — pratimo konačne tekstove do usvajanja.",
+      "parliamentItems": [
+        {
+          "id": "foreigners-law",
+          "dateLabel": "3. decembar · Odbor Skupštine",
+          "title": "Zakon o strancima: 34 amandmana Vlade",
+          "summary": "Na dnevnom redu 180. sjednice Zakonodavnog odbora uvrštena su 34 vladina amandmana na predlog Zakona o strancima.",
+          "note": "Kontrolisati rokove dozvola zaposlenih; konačni uslovi se potvrđuju nakon objave usvojenog teksta.",
+          "source": {
+            "label": "Dnevni red Zakonodavnog odbora",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "tourism-law",
+          "dateLabel": "3. decembar · Odbor Skupštine",
+          "title": "Predlog zakona o turizmu i ugostiteljstvu",
+          "summary": "Predlog zakona uvršten je na dnevni red Zakonodavnog odbora u sklopu priprema za turističku sezonu 2027.",
+          "note": "Za biznis u Ulcinju i na primorju: pratimo usvajanje i eventualne nove zahtjeve za objekte.",
+          "source": {
+            "label": "Dnevni red Zakonodavnog odbora",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "consumer-protection",
+          "dateLabel": "2–3. decembar · Vlada CG",
+          "title": "Dopune Zakona o zaštiti potrošača",
+          "summary": "Vlada je na telefonskoj sjednici 2. decembra razmotrila predlog dopuna Zakona o zaštiti potrošača.",
+          "note": "Za trgovinske i uslužne firme: pratimo objavu teksta i buduće obaveze za poslovanje.",
+          "source": {
+            "label": "Saopštenje Vlade CG",
+            "url": "https://www.gov.me/clanak/saopstenje-o-odlukama-vlade-crne-gore-donijetim-na-telefonskoj-sjednici-odrzanoj-2-decembra-2026-godine"
+          }
+        }
+      ],
+      "practiceSectionTitle": "04 / Praksa računovodstva i kalendar",
+      "practiceItems": [
+        {
+          "id": "gpp-fl",
+          "dateLabel": "Na snazi od 17. novembra · Sl. list br. 167/26",
+          "status": "in_force",
+          "statusLabel": "Na snazi",
+          "category": "reporting",
+          "title": "Ažurirana godišnja prijava fizičkih lica GPP-FL",
+          "summary": "Pravilnik je objavljen 9. novembra (br. 167/26). U obrazac su dodati prilozi A2 i A3 i precizirane kategorije samostalne djelatnosti.",
+          "actionPrefix": "Korak:",
+          "action": "provjeriti obrasce prijava i klasifikaciju prihoda preduzetnika u pripremi za godišnje izvještavanje.",
+          "articleSlug": "gpp-fl-annual-return-appendices-a2-a3",
+          "source": {
+            "label": "Tekst i status propisa (pravna baza)",
+            "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+            "secondary": true
+          }
+        },
+        {
+          "id": "ioppd-dec15",
+          "dateLabel": "15. decembar · Redovni rok",
+          "status": "deadline",
+          "statusLabel": "Rok za prijavu",
+          "category": "calendar",
+          "title": "PDV i IOPPD za novembar",
+          "summary": "Poreski kalendar navodi 15. decembar kao rok za podnošenje mjesečne PDV prijave (za PDV obveznike), IOPPD izvještaja i uplatu doprinosa za novembar.",
+          "actionPrefix": "Korak:",
+          "action": "prikupiti dokumentaciju i podatke o obračunima, uskladiti uplate i provjeriti primjenu rokova za svakog klijenta.",
+          "source": {
+            "label": "Poreski kalendar",
+            "url": "https://eporezi.me/poreski-kalendar",
+            "secondary": true
+          }
+        },
+        {
+          "id": "year-end-2026",
+          "dateLabel": "Praktični podsjetnik · Preporuka",
+          "status": "guidance",
+          "statusLabel": "Podsjetnik",
+          "category": "calendar",
+          "title": "Zatvaranje 2026. godine",
+          "summary": "Planirati usaglašavanje izvoda banaka, potraživanja i obaveza, popis imovine, provjeru osnovnih sredstava i kompletnost dokumentacije.",
+          "actionPrefix": "Korak:",
+          "action": "uskladiti sa računovođom rokove dostave decembarske dokumentacije."
+        }
+      ],
+      "economySectionTitle": "05 / Ekonomija u brojkama",
+      "economyItems": [
+        {
+          "value": "€1 044",
+          "label": "Prosječna neto zarada u oktobru, +2,8% godišnje.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "30. novembar",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4470"
+        },
+        {
+          "value": "+4,9%",
+          "label": "Realni rast BDP-a u III kvartalu.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "30. novembar",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4471"
+        },
+        {
+          "value": "+2,9%",
+          "label": "Rast spoljne trgovine robom za januar–oktobar (preliminarni podaci).",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "27. novembar",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4469"
+        }
+      ],
+      "ctaHeading": "Želite provjeriti kako ove promjene utiču na vaš biznis?",
+      "ctaText": "Računovođe Smart Finance u Ulcinju pripremiće scenario zarada za 2027, uskladiti prijave i pomoći oko zatvaranja poslovne godine.",
+      "ctaButton": "Razgovarajte sa računovođom",
+      "ctaPrefillMessage": "Upit povodom izdanja br. 1 Regulatorne analitike (27. nov – 3. dec 2026).",
+      "methodologyTitle": "Kako pripremamo analitiku",
+      "methodologyText": "Izdanje priprema sektor računovodstva Smart Finance Doo (Ulcinj) na osnovu objava Skupštine Crne Gore (zakoni.skupstina.me), Vlade (gov.me), Službenog lista CG, MONSTAT-a i pravnih baza. Važeći propisi, predlozi zakona i radne preporuke jasno su razdvojeni; sekundarni izvori su posebno označeni.",
+      "disclaimer": "Sadržaj je informativnog karaktera i ne predstavlja pojedinačni poreski ili pravni savjet."
+    },
+    "sq": {
+      "seoTitle": "Analitika rregullatore në Mal të Zi: 4 dhjetor 2026 | Smart Finance",
+      "seoDescription": "Çfarë ndryshon për biznesin në Mal të Zi (27 nëntor – 3 dhjetor 2026): projektligji EPA 1275 për tatimin mbi pagat, nismat e TVSH-së për hotelet 7%/9%, GPP-FL dhe të dhënat e MONSTAT.",
+      "eyebrow": "SMART FINANCE / ULQIN · NUMRI 1",
+      "title": "Çfarë ndryshon për biznesin në Mal të Zi",
+      "periodLabel": "27 nëntor – 3 dhjetor 2026",
+      "publishedLabel": "Publikuar më 4 dhjetor 2026",
+      "lead": "Tatimet, llogaritja e pagave, rregullimi dhe përgatitja për vitin 2027.",
+      "featuredSectionTitle": "01 / Kryesore për biznesin dhe kontabilitetin",
+      "featuredItem": {
+        "dateLabel": "2–3 dhjetor · Projektligji EPA 1275",
+        "status": "draft_bill",
+        "statusLabel": "Projektligj",
+        "category": "payroll",
+        "title": "Propozohet heqja e normës 15% të tatimit mbi të ardhurat për pagat",
+        "summary": "Projektligji i qeverisë u dorëzua në Parlament më 2 dhjetor. Data e propozuar e zbatimit është 1 janar 2027, me kusht që ligji të miratohet.",
+        "table": {
+          "headers": ["Pjesa e të ardhurës së tatueshme (bruto)", "Shkalla aktuale në tekstin e projektit", "E propozuar"],
+          "rows": [
+            ["Deri në €700", "0%", "0%"],
+            ["€700–1 000", "9%", "9%"],
+            ["Mbi €1 000", "15%", "9%"]
+          ]
+        },
+        "exampleLabel": "Shembull:",
+        "exampleText": "për të ardhur të tatueshme bruto €1 500, tatimi sipas shkallës së treguar do të ishte €102 tani dhe €72 sipas projektit. Diferenca €30 në muaj pa shtesën komunale (prirez) dhe llogaritje të tjera.",
+        "actionPrefix": "Veprimi:",
+        "action": "përgatitni skenarët e llogaritjes së pagave për janarin; cilësimet aktuale ruajini tani për tani.",
+        "articleSlug": "epa-1275-income-tax-2027",
+        "source": {
+          "label": "Teksti i projektligjit në Parlament (EPA 1275)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      },
+      "regulationSectionTitle": "02 / Tatimet dhe rregullimi",
+      "regulationItems": [
+        {
+          "id": "hotel-vat",
+          "dateLabel": "Pasqyra 3 dhj · Nismat EPA 1242, 1248, 1251 (tet–nën)",
+          "status": "draft_bill",
+          "statusLabel": "Nisma ligjore",
+          "category": "taxes",
+          "title": "TVSH-ja për hotelet: opcionet 7% dhe 9%",
+          "summary": "Portali profesional ePorezi publikoi pasqyrën e dy nismave të deputetëve (jo projektligje të Qeverisë) për uljen e TVSH-së (PDV) për shërbimet e akomodimit nga 15% në 7% ose 9%. Për opcionin 9% propozohet zbatimi nga janari 2027; një nismë e veçantë prek karburantin, barnat dhe ushqimet.",
+          "actionPrefix": "Veprimi:",
+          "action": "hotelet dhe apartamentet të përgatisin variantet e çmimeve dhe marzhit; normat në sistemin kontabël mos i ndryshoni ende.",
+          "articleSlug": "hotel-vat-7-9-percent-initiatives",
+          "source": {
+            "label": "Pasqyra e projekteve EPA 1242, 1248, 1251",
+            "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+            "secondary": true
+          }
+        },
+        {
+          "id": "min-cit",
+          "dateLabel": "3 dhjetor · Rendi i ditës në Parlament",
+          "status": "parliament_agenda",
+          "statusLabel": "Komisioni parlamentar",
+          "category": "taxes",
+          "title": "Tatimi minimal mbi fitimin e korporatave",
+          "summary": "Në rendin e ditës së Komisionit Legjislativ (seanca e 180-të) janë katër amendamente për projektligjin e tatimit minimal mbi fitimin e personave juridikë.",
+          "actionPrefix": "Veprimi:",
+          "action": "ndiqni tekstin përfundimtar dhe kriteret e zbatimit; ky njoftim nuk vendos detyrim për DOO-të e zakonshme të vogla.",
+          "source": {
+            "label": "Rendi i ditës i seancës së 180-të",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "euro-model",
+          "dateLabel": "3 dhjetor · Koncepti i reformës",
+          "status": "guidance",
+          "statusLabel": "Orientim politik",
+          "category": "regulation",
+          "title": "Euro model: drejtimi i reformës tatimore",
+          "summary": "Kryeministri prezantoi konceptin ekonomik në një tryezë të rrumbullakët. Ai vijon programet Evropa sad dhe parashikon mbështetje në tatimet indirekte.",
+          "actionPrefix": "Veprimi:",
+          "action": "merrni parasysh ndryshimet e mundshme të barrës tatimore në buxhetimin e vitit 2027; fjalimi në vetvete nuk vendos rregulla të reja.",
+          "source": {
+            "label": "Njoftimi i Qeverisë së Malit të Zi",
+            "url": "https://www.gov.me/clanak/predsjednik-vlade-na-ekonomskom-fakultetu-okrugli-sto-euro-model-iz-ugla-ekonomske-nauke-koristi-troskovi-i-izazovi"
+          }
+        }
+      ],
+      "parliamentSectionTitle": "03 / Nën vëzhgim në Parlament dhe Qeveri",
+      "parliamentIntro": "Çështjet e përfshira në rendin e ditës të Komisionit Legjislativ të Parlamentit dhe të mbledhjeve të Qeverisë këtë javë — po ndjekim tekstet përfundimtare deri në miratim.",
+      "parliamentItems": [
+        {
+          "id": "foreigners-law",
+          "dateLabel": "3 dhjetor · Komisioni parlamentar",
+          "title": "Ligji për të huajt: 34 amendamente të qeverisë",
+          "summary": "Në rendin e ditës të seancës së 180-të të Komisionit Legjislativ u përfshinë 34 amendamente qeveritare për projektligjin e të huajve.",
+          "note": "Kontrolloni afatet e lejeve të punonjësve; kushtet përfundimtare konfirmohen pas publikimit të tekstit të miratuar.",
+          "source": {
+            "label": "Rendi i ditës i Komisionit Legjislativ",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "tourism-law",
+          "dateLabel": "3 dhjetor · Komisioni parlamentar",
+          "title": "Projektligji për turizmin dhe hotelierinë",
+          "summary": "Projektligji u fut në rendin e ditës të Komisionit Legjislativ në prag të përgatitjeve për sezonin turistik 2027.",
+          "note": "Për bizneset në Ulqin dhe bregdet: po ndjekim miratimin dhe kërkesat e mundshme të reja për objektet.",
+          "source": {
+            "label": "Rendi i ditës i Komisionit Legjislativ",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "consumer-protection",
+          "dateLabel": "2–3 dhjetor · Qeveria e MZ",
+          "title": "Plotësimet në Ligjin për mbrojtjen e konsumatorëve",
+          "summary": "Qeveria shqyrtoi projektin e plotësimeve të Ligjit për mbrojtjen e konsumatorëve në seancën telefonike të 2 dhjetorit.",
+          "note": "Për kompanitë tregtare dhe të shërbimeve: ndjekim publikimin e tekstit dhe detyrimet e ardhshme.",
+          "source": {
+            "label": "Njoftimi i Qeverisë së MZ",
+            "url": "https://www.gov.me/clanak/saopstenje-o-odlukama-vlade-crne-gore-donijetim-na-telefonskoj-sjednici-odrzanoj-2-decembra-2026-godine"
+          }
+        }
+      ],
+      "practiceSectionTitle": "04 / Praktika e kontabilitetit dhe kalendari",
+      "practiceItems": [
+        {
+          "id": "gpp-fl",
+          "dateLabel": "Në fuqi nga 17 nëntori · Gazeta Zyrtare nr. 167/26",
+          "status": "in_force",
+          "statusLabel": "Në fuqi",
+          "category": "reporting",
+          "title": "Përditësohet deklarata vjetore GPP-FL",
+          "summary": "Rregullorja u publikua më 9 nëntor (nr. 167/26). Formularit iu shtuan shtojcat A2 dhe A3 dhe u saktësuan kategoritë e veprimtarisë së pavarur.",
+          "actionPrefix": "Veprimi:",
+          "action": "kontrolloni shabllonet e deklaratave dhe klasifikimin e të ardhurave të sipërmarrësve para raportimit vjetor.",
+          "articleSlug": "gpp-fl-annual-return-appendices-a2-a3",
+          "source": {
+            "label": "Teksti dhe statusi i aktit (baza ligjore)",
+            "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+            "secondary": true
+          }
+        },
+        {
+          "id": "ioppd-dec15",
+          "dateLabel": "15 dhjetor · Afati i planifikuar",
+          "status": "deadline",
+          "statusLabel": "Afat raportimi",
+          "category": "calendar",
+          "title": "PDV dhe IOPPD për nëntorin",
+          "summary": "Kalendari tatimor shënon 15 dhjetorin si afat për dorëzimin e deklaratës mujore të PDV-së (për subjektet me TVSH), raportit IOPPD dhe pagesën e kontributeve.",
+          "actionPrefix": "Veprimi:",
+          "action": "mblidhni dokumentet dhe të dhënat e pagave, rakordoni pagesat dhe verifikoni zbatimin e afateve për secilin klient.",
+          "source": {
+            "label": "Kalendari tatimor",
+            "url": "https://eporezi.me/poreski-kalendar",
+            "secondary": true
+          }
+        },
+        {
+          "id": "year-end-2026",
+          "dateLabel": "Kujtesë praktike · Rekomandim",
+          "status": "guidance",
+          "statusLabel": "Kujtesë",
+          "category": "calendar",
+          "title": "Mbyllja e vitit 2026",
+          "summary": "Planifikoni rakordimin e bankave, kërkesave dhe detyrimeve, inventarin, kontrollin e mjeteve kryesore dhe plotësinë e dokumentacionit burimor.",
+          "actionPrefix": "Veprimi:",
+          "action": "dakordoni me kontabilistin afatet e dorëzimit të dokumenteve të dhjetorit."
+        }
+      ],
+      "economySectionTitle": "05 / Ekonomia në shifra",
+      "economyItems": [
+        {
+          "value": "€1 044",
+          "label": "Paga mesatare neto në tetor, +2,8% në bazë vjetore.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "30 nëntor",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4470"
+        },
+        {
+          "value": "+4,9%",
+          "label": "Rritja reale e PBB-së në tremujorin III.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "30 nëntor",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4471"
+        },
+        {
+          "value": "+2,9%",
+          "label": "Rritja e tregtisë së jashtme të mallrave janar–tetor (të dhëna paraprake).",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "27 nëntor",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4469"
+        }
+      ],
+      "ctaHeading": "Dëshironi të kontrolloni si ndikojnë këto ndryshime në biznesin tuaj?",
+      "ctaText": "Kontabilistët e Smart Finance në Ulqin përgatisin skenarët e pagave për 2027, verifikojnë deklaratat dhe asistojnë në mbylljen e vitit fiskal.",
+      "ctaButton": "Diskutoni me kontabilistin",
+      "ctaPrefillMessage": "Pyetje rreth numrit 1 të Analitikës rregullatore (27 nëntor – 3 dhjetor 2026).",
+      "methodologyTitle": "Si e përgatisim analitikën",
+      "methodologyText": "Ky botim përgatitet nga departamenti i kontabilitetit i Smart Finance Doo (Ulqin) bazuar në publikimet e Parlamentit të Malit të Zi (zakoni.skupstina.me), Qeverisë (gov.me), Gazetës Zyrtare, MONSTAT-it dhe bazave ligjore. Rregullat në fuqi, projektligjet dhe udhëzimet praktike ndahen qartë; burimet dytësore shënohen veçmas.",
+      "disclaimer": "Ky material ka karakter informues dhe nuk përbën këshillim individual tatimor apo ligjor."
+    },
+    "en": {
+      "seoTitle": "Montenegro Regulatory Insights: Dec 4, 2026 Issue | Smart Finance",
+      "seoDescription": "What is changing for businesses in Montenegro (Nov 27 – Dec 3, 2026): draft bill EPA 1275 on salary tax, hotel VAT 7%/9% proposals, GPP-FL update, Parliament agenda, and MONSTAT data.",
+      "eyebrow": "SMART FINANCE / ULCINJ · ISSUE #1",
+      "title": "What Is Changing for Business in Montenegro",
+      "periodLabel": "November 27 – December 3, 2026",
+      "publishedLabel": "Published December 4, 2026",
+      "lead": "Taxes, payroll modeling, regulation, and preparation for 2027.",
+      "featuredSectionTitle": "01 / Key Watch for Business & Accounting",
+      "featuredItem": {
+        "dateLabel": "Dec 2–3 · Draft Bill EPA 1275",
+        "status": "draft_bill",
+        "statusLabel": "Draft Bill",
+        "category": "payroll",
+        "title": "Proposal to eliminate the 15% personal income tax bracket on salaries",
+        "summary": "The government draft entered Parliament on December 2. Proposed effective date is January 1, 2027, subject to parliamentary adoption.",
+        "table": {
+          "headers": ["Taxable Gross Income Bracket", "Current Scale in Draft Text", "Proposed"],
+          "rows": [
+            ["Up to €700", "0%", "0%"],
+            ["€700–1,000", "9%", "9%"],
+            ["Over €1,000", "15%", "9%"]
+          ]
+        },
+        "exampleLabel": "Example:",
+        "exampleText": "on €1,500 of taxable gross salary, tax under the stated scale is €102 currently versus €72 under the draft — a €30/month difference before municipal surtax (prirez) and other payroll items.",
+        "actionPrefix": "Action:",
+        "action": "prepare January payroll calculation scenarios; keep current system settings unchanged for now.",
+        "articleSlug": "epa-1275-income-tax-2027",
+        "source": {
+          "label": "Draft bill text in Parliament (EPA 1275)",
+          "url": "https://zakoni.skupstina.me/download/622d96df-968a-4e48-8ba6-fbb7c5da745d"
+        }
+      },
+      "regulationSectionTitle": "02 / Taxes & Regulation",
+      "regulationItems": [
+        {
+          "id": "hotel-vat",
+          "dateLabel": "Dec 3 Overview · MP Bills EPA 1242, 1248, 1251 (Oct–Nov)",
+          "status": "draft_bill",
+          "statusLabel": "Proposals",
+          "category": "taxes",
+          "title": "Hotel VAT: 7% and 9% options",
+          "summary": "Tax portal ePorezi published an overview of two MP-submitted initiatives (not Government bills) to cut VAT (PDV) on accommodation from 15% to 7% or 9%, with the 9% option proposed from January 2027. A separate MP initiative covers fuel, medicines, and food staples.",
+          "actionPrefix": "Action:",
+          "action": "hotels and apartment operators should model pricing and margin scenarios; do not alter accounting system rates yet.",
+          "articleSlug": "hotel-vat-7-9-percent-initiatives",
+          "source": {
+            "label": "Overview of EPA 1242, 1248, 1251",
+            "url": "https://eporezi.me/novosti/predlozi-poslanika-pdv-2026",
+            "secondary": true
+          }
+        },
+        {
+          "id": "min-cit",
+          "dateLabel": "Dec 3 · Parliamentary Agenda",
+          "status": "parliament_agenda",
+          "statusLabel": "Committee Agenda",
+          "category": "taxes",
+          "title": "Minimum corporate income tax",
+          "summary": "The Legislative Committee agenda (180th session) includes four amendments to the draft law on minimum corporate profit tax.",
+          "actionPrefix": "Action:",
+          "action": "monitor the final adopted text and scope criteria; this agenda item does not create a new obligation for ordinary small DOOs.",
+          "source": {
+            "label": "180th Committee Session Agenda",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "euro-model",
+          "dateLabel": "Dec 3 · Policy Concept",
+          "status": "guidance",
+          "statusLabel": "Policy Direction",
+          "category": "regulation",
+          "title": "Euro model: direction of tax reform",
+          "summary": "The Prime Minister presented the economic concept at a roundtable. It builds on the Evropa sad programs and emphasizes indirect taxation.",
+          "actionPrefix": "Action:",
+          "action": "factor potential tax-burden shifts into 2027 budgeting; the presentation itself introduces no binding rules.",
+          "source": {
+            "label": "Government of Montenegro Release",
+            "url": "https://www.gov.me/clanak/predsjednik-vlade-na-ekonomskom-fakultetu-okrugli-sto-euro-model-iz-ugla-ekonomske-nauke-koristi-troskovi-i-izazovi"
+          }
+        }
+      ],
+      "parliamentSectionTitle": "03 / On Watch in Parliament & Government",
+      "parliamentIntro": "Items placed on the Legislative Committee and Government agendas this week — tracking final texts through adoption.",
+      "parliamentItems": [
+        {
+          "id": "foreigners-law",
+          "dateLabel": "Dec 3 · Legislative Committee",
+          "title": "Law on Foreigners: 34 government amendments",
+          "summary": "Thirty-four government amendments to the draft Law on Foreigners were placed on the 180th Legislative Committee agenda.",
+          "note": "Track employee permit expiry dates; final rules will be verified once the adopted text is published.",
+          "source": {
+            "label": "Legislative Committee Agenda",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "tourism-law",
+          "dateLabel": "Dec 3 · Legislative Committee",
+          "title": "Draft Law on Tourism & Hospitality",
+          "summary": "The draft Tourism and Hospitality Law was included on the Legislative Committee agenda ahead of the 2027 season.",
+          "note": "For Ulcinj and coastal hospitality clients: monitoring adoption and any new facility compliance rules.",
+          "source": {
+            "label": "Legislative Committee Agenda",
+            "url": "https://zakoni.skupstina.me/radna-tijela/28-saziv/zakonodavni-odbor/sjednice/180-sjednica-zakonodavnog-odbora"
+          }
+        },
+        {
+          "id": "consumer-protection",
+          "dateLabel": "Dec 2–3 · Government Session",
+          "title": "Amendments to the Consumer Protection Law",
+          "summary": "The Government reviewed draft supplements to the Consumer Protection Law during its December 2 session.",
+          "note": "Retail and service businesses: monitoring text publication and upcoming operational requirements.",
+          "source": {
+            "label": "Government Press Release",
+            "url": "https://www.gov.me/clanak/saopstenje-o-odlukama-vlade-crne-gore-donijetim-na-telefonskoj-sjednici-odrzanoj-2-decembra-2026-godine"
+          }
+        }
+      ],
+      "practiceSectionTitle": "04 / Accounting Practice & Calendar",
+      "practiceItems": [
+        {
+          "id": "gpp-fl",
+          "dateLabel": "In force since Nov 17 · Gazette No. 167/26",
+          "status": "in_force",
+          "statusLabel": "In Force",
+          "category": "reporting",
+          "title": "Annual personal return GPP-FL updated",
+          "summary": "Rulebook published November 9 (No. 167/26). Appendices A2 and A3 were added and self-employment activity categories clarified.",
+          "actionPrefix": "Action:",
+          "action": "verify return templates and entrepreneur income classification ahead of annual filings.",
+          "articleSlug": "gpp-fl-annual-return-appendices-a2-a3",
+          "source": {
+            "label": "Rulebook text and status (legal database)",
+            "url": "https://invero.me/mne/montenegro/legislation/pravilnik-o-izmjenama-pravilnika-o-obliku-i-sadrzini-godisnje-prijave-za-obracunavanje-i-placanje-poreza-na-dohodak-fizickih-lica--docb21c6511",
+            "secondary": true
+          }
+        },
+        {
+          "id": "ioppd-dec15",
+          "dateLabel": "Dec 15 · Planned Deadline",
+          "status": "deadline",
+          "statusLabel": "Filing Deadline",
+          "category": "calendar",
+          "title": "November PDV & IOPPD filings",
+          "summary": "The tax calendar lists December 15 as the deadline for filing the monthly PDV (VAT) return (for VAT payers), the IOPPD payroll report, and paying November contributions.",
+          "actionPrefix": "Action:",
+          "action": "collect source documents and payroll records, reconcile payments, and confirm statutory applicability per client.",
+          "source": {
+            "label": "Tax Calendar",
+            "url": "https://eporezi.me/poreski-kalendar",
+            "secondary": true
+          }
+        },
+        {
+          "id": "year-end-2026",
+          "dateLabel": "Practical Checklist · Editorial Guidance",
+          "status": "guidance",
+          "statusLabel": "Checklist",
+          "category": "calendar",
+          "title": "2026 year-end closing",
+          "summary": "Schedule bank reconciliations, AR/AP confirmations, physical inventory counts, fixed-asset checks, and source document completeness.",
+          "actionPrefix": "Action:",
+          "action": "agree December source-document handoff deadlines with your accountant."
+        }
+      ],
+      "economySectionTitle": "05 / Economy in Numbers",
+      "economyItems": [
+        {
+          "value": "€1,044",
+          "label": "Average net salary in October, +2.8% YoY.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "Nov 30",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4470"
+        },
+        {
+          "value": "+4.9%",
+          "label": "Real GDP growth in Q3.",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "Nov 30",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4471"
+        },
+        {
+          "value": "+2.9%",
+          "label": "Foreign merchandise trade growth Jan–Oct (preliminary).",
+          "sourceLabel": "MONSTAT",
+          "sourceDate": "Nov 27",
+          "sourceUrl": "https://www.monstat.org/eng/novosti.php?id=4469"
+        }
+      ],
+      "ctaHeading": "Need to assess how these updates affect your business?",
+      "ctaText": "Smart Finance accountants in Ulcinj can model 2027 payroll costs, verify your filings, and prepare your year-end closing.",
+      "ctaButton": "Discuss with an Accountant",
+      "ctaPrefillMessage": "Question regarding Regulatory Insights Issue #1 (Nov 27 – Dec 3, 2026).",
+      "methodologyTitle": "How we compile this brief",
+      "methodologyText": "Compiled by the accounting practice of Smart Finance Doo (Ulcinj) from publications of the Parliament of Montenegro (zakoni.skupstina.me), Government (gov.me), Official Gazette, MONSTAT, and specialized legal databases. Active regulations, draft bills, and practical checklists are clearly separated; secondary sources are explicitly labeled.",
+      "disclaimer": "For informational purposes only; does not constitute individual tax or legal advice."
+    }
+  }
+}

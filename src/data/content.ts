@@ -34,6 +34,7 @@ export interface SiteTranslation {
     workflow: string;
     about: string;
     industries: string;
+    analytics: string;
     contacts: string;
     cta: string;
     openMenu: string;
@@ -120,6 +121,7 @@ export interface SiteTranslation {
   footer: {
     location: string;
     rights: string;
+    analyticsLinkLabel: string;
   };
   contacts: {
     address: string;
@@ -153,6 +155,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
       workflow: "Как мы работаем",
       about: "О компании",
       industries: "Сферы бизнеса",
+      analytics: "Нормативная аналитика",
       contacts: "Контакты",
       cta: "Узнать стоимость",
       openMenu: "Открыть меню",
@@ -370,6 +373,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
     footer: {
       location: "Bulevar Majke Tereze BB, Ulcinj, Montenegro",
       rights: "Все права защищены.",
+      analyticsLinkLabel: "Нормативная аналитика",
     },
     contacts: {
       ...SHARED_CONTACTS,
@@ -387,6 +391,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
       workflow: "Kako radimo",
       about: "O nama",
       industries: "Djelatnosti",
+      analytics: "Regulatorna analitika",
       contacts: "Kontakt",
       cta: "Saznajte cijenu",
       openMenu: "Otvori meni",
@@ -604,6 +609,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
     footer: {
       location: "Bulevar Majke Tereze BB, Ulcinj, Crna Gora",
       rights: "Sva prava zadržana.",
+      analyticsLinkLabel: "Regulatorna analitika",
     },
     contacts: {
       ...SHARED_CONTACTS,
@@ -621,6 +627,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
       workflow: "Si punojmë",
       about: "Rreth nesh",
       industries: "Sektorët",
+      analytics: "Analitika rregullatore",
       contacts: "Kontakti",
       cta: "Mësoni çmimin",
       openMenu: "Hap menynë",
@@ -838,6 +845,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
     footer: {
       location: "Bulevar Majke Tereze BB, Ulcinj - Ulqin, Mali i Zi",
       rights: "Të gjitha të drejtat e rezervuara.",
+      analyticsLinkLabel: "Analitika rregullatore",
     },
     contacts: {
       ...SHARED_CONTACTS,
@@ -855,6 +863,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
       workflow: "How We Work",
       about: "About Us",
       industries: "Industries",
+      analytics: "Regulatory Insights",
       contacts: "Contacts",
       cta: "Get a Quote",
       openMenu: "Open menu",
@@ -1072,6 +1081,7 @@ export const TRANSLATIONS: Record<Locale, SiteTranslation> = {
     footer: {
       location: "Bulevar Majke Tereze BB, Ulcinj, Montenegro",
       rights: "All rights reserved.",
+      analyticsLinkLabel: "Regulatory Insights",
     },
     contacts: {
       ...SHARED_CONTACTS,
