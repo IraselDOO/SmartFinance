@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CheckCircle, AlertCircle, Clock3, Loader2, Mail, MapPin, Phone } from "lucide-react";
 import { SiteTranslation } from "@/data/content";
+import { trackContactClick, trackLeadSubmit } from "@/lib/gtag";
 
 interface ContactSectionProps {
   t: SiteTranslation;
@@ -41,6 +42,11 @@ export default function ContactSection({ t, locale }: ContactSectionProps) {
       }
 
       setStatus("success");
+      trackLeadSubmit({
+        formLocation: "contact_section",
+        locale,
+        serviceName: contactSection.inlineServiceLabel,
+      });
       setName("");
       setContact("");
     } catch (err: any) {
@@ -129,22 +135,73 @@ export default function ContactSection({ t, locale }: ContactSectionProps) {
         </div>
 
         <div className="sf-contact__details">
-          <a className="sf-contact__phone" href={`tel:+${contacts.phoneClean}`}>
+          <a
+            className="sf-contact__phone"
+            href={`tel:+${contacts.phoneClean}`}
+            onClick={() =>
+              trackContactClick({
+                channel: "phone",
+                location: "contact_section",
+                locale,
+              })
+            }
+          >
             <Phone aria-hidden="true" />
             {contacts.phone}
           </a>
           <nav className="sf-contact__messengers" aria-label={contactSection.messengersAria}>
-            <a href={contacts.whatsappUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              href={contacts.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackContactClick({
+                  channel: "whatsapp",
+                  location: "contact_section",
+                  locale,
+                })
+              }
+            >
               WhatsApp <ArrowUpRight aria-hidden="true" />
             </a>
-            <a href={contacts.telegramUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              href={contacts.telegramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackContactClick({
+                  channel: "telegram",
+                  location: "contact_section",
+                  locale,
+                })
+              }
+            >
               Telegram <ArrowUpRight aria-hidden="true" />
             </a>
-            <a href={contacts.viberUrl}>
+            <a
+              href={contacts.viberUrl}
+              onClick={() =>
+                trackContactClick({
+                  channel: "viber",
+                  location: "contact_section",
+                  locale,
+                })
+              }
+            >
               Viber <ArrowUpRight aria-hidden="true" />
             </a>
           </nav>
-          <a className="sf-contact__item" href={`mailto:${contacts.email}`}>
+          <a
+            className="sf-contact__item"
+            href={`mailto:${contacts.email}`}
+            onClick={() =>
+              trackContactClick({
+                channel: "email",
+                location: "contact_section",
+                locale,
+              })
+            }
+          >
             <Mail aria-hidden="true" />
             <span>{contacts.email}</span>
           </a>

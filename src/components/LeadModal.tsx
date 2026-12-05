@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { X, ArrowRight, ArrowUpRight, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
 import { SiteTranslation } from "@/data/content";
+import { trackContactClick, trackLeadSubmit } from "@/lib/gtag";
 
 interface LeadModalProps {
   t: SiteTranslation;
@@ -87,6 +88,11 @@ export default function LeadModal({
       }
 
       setStatus("success");
+      trackLeadSubmit({
+        formLocation: "lead_modal",
+        locale,
+        serviceName: formData.service,
+      });
     } catch (err: any) {
       setStatus("error");
       setErrorMessage(err.message || modal.defaultError);
@@ -141,6 +147,13 @@ export default function LeadModal({
                   href={contacts.whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() =>
+                    trackContactClick({
+                      channel: "whatsapp",
+                      location: "lead_modal_success",
+                      locale,
+                    })
+                  }
                 >
                   WhatsApp <ArrowUpRight aria-hidden="true" />
                 </a>
@@ -148,6 +161,13 @@ export default function LeadModal({
                   href={contacts.telegramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() =>
+                    trackContactClick({
+                      channel: "telegram",
+                      location: "lead_modal_success",
+                      locale,
+                    })
+                  }
                 >
                   Telegram <ArrowUpRight aria-hidden="true" />
                 </a>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import "./globals.css";
 import "./sections.css";
 import "./analytics.css";
@@ -45,6 +46,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.variable}>
       <body className="font-sans antialiased text-gray-900 bg-white selection:bg-[#F9A307] selection:text-[#07111a]">
+        <GoogleAnalytics />
         {children}
       </body>
     </html>

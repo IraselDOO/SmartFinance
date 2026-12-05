@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, ArrowRight, Phone } from "lucide-react";
 import { LOCALES, Locale, SiteTranslation } from "@/data/content";
+import { trackContactClick } from "@/lib/gtag";
 
 interface HeaderProps {
   t: SiteTranslation;
@@ -161,6 +162,13 @@ export default function Header({
               <a
                 href={`tel:+${t.contacts.phoneClean}`}
                 className="office-header__phone"
+                onClick={() =>
+                  trackContactClick({
+                    channel: "phone",
+                    location: "header_desktop",
+                    locale,
+                  })
+                }
               >
                 <Phone aria-hidden="true" />
                 <span>{t.contacts.phone}</span>
@@ -222,6 +230,13 @@ export default function Header({
           <a
             href={`tel:+${t.contacts.phoneClean}`}
             className="office-mobile-menu__phone"
+            onClick={() =>
+              trackContactClick({
+                channel: "phone",
+                location: "header_mobile",
+                locale,
+              })
+            }
           >
             <Phone aria-hidden="true" />
             <span>{t.contacts.phone}</span>
