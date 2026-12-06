@@ -43,3 +43,8 @@ next-env.d.ts
 /artifacts/
 /docs/
 /Source/
+
+# service account & analytics credentials
+/secrets/
+*service-account*.json
+*credentials*.json

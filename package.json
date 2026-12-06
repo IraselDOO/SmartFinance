@@ -5,7 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "analytics": "node scripts/analytics-report.mjs",
+    "analytics:28d": "node scripts/analytics-report.mjs --days 28",
+    "analytics:json": "node scripts/analytics-report.mjs --json",
+    "analytics:check": "node scripts/analytics-report.mjs --check"
   },
   "dependencies": {
     "clsx": "^2.1.1",
