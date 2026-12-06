@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CheckCircle, AlertCircle, Clock3, Loader2, Mail, MapPin, Phone } from "lucide-react";
 import { SiteTranslation } from "@/data/content";
+import { getLeadAttribution } from "@/lib/attribution";
 import { trackContactClick, trackLeadSubmit } from "@/lib/gtag";
 
 interface ContactSectionProps {
@@ -24,6 +25,7 @@ export default function ContactSection({ t, locale }: ContactSectionProps) {
     setErrorMessage("");
 
     try {
+      const attribution = getLeadAttribution();
       const res = await fetch("/api/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -33,6 +35,7 @@ export default function ContactSection({ t, locale }: ContactSectionProps) {
           service: contactSection.inlineServiceLabel,
           message: "",
           locale,
+          attribution,
         }),
       });
 
@@ -45,7 +48,10 @@ export default function ContactSection({ t, locale }: ContactSectionProps) {
       trackLeadSubmit({
         formLocation: "contact_section",
         locale,
+        serviceId: "inline_contact",
         serviceName: contactSection.inlineServiceLabel,
+        pagePath: attribution?.pagePath,
+        contentSlug: attribution?.contentSlug,
       });
       setName("");
       setContact("");

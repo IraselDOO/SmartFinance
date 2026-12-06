@@ -6,6 +6,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import LeadModal from "@/components/LeadModal";
 import { Locale, TRANSLATIONS } from "@/data/content";
+import { persistLocalePreference } from "@/data/locale";
+import { setUserLocale, trackLanguageChange } from "@/lib/gtag";
 
 interface AnalyticsModalContextValue {
   openModal: (serviceTitle?: string, prefillMessage?: string) => void;
@@ -34,13 +36,20 @@ export default function AnalyticsShell({ locale, children }: AnalyticsShellProps
   const [prefillMessage, setPrefillMessage] = useState<string>("");
 
   useEffect(() => {
-    window.localStorage.setItem("sf_locale_v2", locale);
+    persistLocalePreference(locale);
     document.documentElement.lang = locale === "me" ? "sr-Latn-ME" : locale;
+    setUserLocale(locale);
   }, [locale]);
 
   const handleChangeLocale = (nextLocale: Locale) => {
     if (nextLocale === locale) return;
-    window.localStorage.setItem("sf_locale_v2", nextLocale);
+    persistLocalePreference(nextLocale);
+    setUserLocale(nextLocale);
+    trackLanguageChange({
+      fromLocale: locale,
+      toLocale: nextLocale,
+      pagePath: pathname,
+    });
     const segments = pathname.split("/");
     if (segments.length > 1) {
       segments[1] = nextLocale;

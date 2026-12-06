@@ -12,7 +12,8 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import LeadModal from "@/components/LeadModal";
 import { Locale, TRANSLATIONS } from "@/data/content";
-import { detectBrowserLocale } from "@/data/locale";
+import { detectBrowserLocale, persistLocalePreference } from "@/data/locale";
+import { setUserLocale, trackLanguageChange } from "@/lib/gtag";
 
 export default function Home() {
   const [locale, setLocale] = useState<Locale>("en");
@@ -22,7 +23,10 @@ export default function Home() {
   const [selectedService, setSelectedService] = useState<string>(t.modal.costInquiryKey);
 
   useEffect(() => {
-    setLocale(detectBrowserLocale());
+    const detected = detectBrowserLocale();
+    setLocale(detected);
+    persistLocalePreference(detected);
+    setUserLocale(detected);
   }, []);
 
   useEffect(() => {
@@ -30,8 +34,15 @@ export default function Home() {
   }, [locale]);
 
   const handleSelectLocale = (nextLocale: Locale) => {
+    if (nextLocale === locale) return;
     setLocale(nextLocale);
-    window.localStorage.setItem("sf_locale_v2", nextLocale);
+    persistLocalePreference(nextLocale);
+    setUserLocale(nextLocale);
+    trackLanguageChange({
+      fromLocale: locale,
+      toLocale: nextLocale,
+      pagePath: "/",
+    });
   };
 
   const handleOpenModal = (serviceTitle?: string) => {

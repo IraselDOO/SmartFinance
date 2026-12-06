@@ -3,7 +3,8 @@
 import { useState, useEffect } from "react";
 import { X, ArrowRight, ArrowUpRight, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
 import { SiteTranslation } from "@/data/content";
-import { trackContactClick, trackLeadSubmit } from "@/lib/gtag";
+import { getLeadAttribution } from "@/lib/attribution";
+import { resolveServiceId, trackContactClick, trackLeadSubmit } from "@/lib/gtag";
 
 interface LeadModalProps {
   t: SiteTranslation;
@@ -75,10 +76,11 @@ export default function LeadModal({
     setErrorMessage("");
 
     try {
+      const attribution = getLeadAttribution();
       const res = await fetch("/api/lead", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...formData, locale }),
+        body: JSON.stringify({ ...formData, locale, attribution }),
       });
 
       const data = await res.json();
@@ -88,10 +90,18 @@ export default function LeadModal({
       }
 
       setStatus("success");
+      const serviceId = resolveServiceId(
+        formData.service,
+        servicesSection.items,
+        modal.generalConsultation
+      );
       trackLeadSubmit({
         formLocation: "lead_modal",
         locale,
+        serviceId,
         serviceName: formData.service,
+        pagePath: attribution?.pagePath,
+        contentSlug: attribution?.contentSlug,
       });
     } catch (err: any) {
       setStatus("error");
